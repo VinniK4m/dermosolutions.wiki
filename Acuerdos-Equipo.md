@@ -1,12 +1,16 @@
 ## ACUERDOS 
 
-* Llegaremos puntualmente a las reuniones en las horas acordadas 
+* Realizar reunión semanal los días martes 10:00 pm para establecer plan semanal.
+* Realizar reunión los días sábados 9:00 pm para seguimientos y avances. 
+* Asistir puntualmente a las reuniones en las horas acordadas 
+* Realizan un acta de memoria de la reunión semanal
 * En caso de presentar inconveniente a la asistencia de las reuniones infórmalas por lo menos con 12 horas de anterioridad por el canal de comunicación seleccionado, que para este caso será slack 
-* Revisar los temas de la semana de forma individual para la reunión del lunes 
-* Comunicar con tiempo a los integrantes del equipo las dificultades del proyecto para resolverlos rápidamente 
-* Cada integrante procurará entregar sus tareas asignadas con los estándares mínimos de calidad 
-* Cada integrante procurará comunicarse de manera respetuosa con los integrantes del equipo 
-* Las tareas del proyecto serán asignadas dependiendo del perfil y los conocimientos de cada integrante 
+* Revisar los temas de la semana de forma individual para la reunión semanal. 
+* Comunicar con tiempo a los integrantes del equipo las dificultades del proyecto para resolverlos rápidamente.
+* Cada integrante procurará entregar sus tareas asignadas con los estándares mínimos de calidad.
+* Cada integrante procurará comunicarse de manera respetuosa con los integrantes del equipo.
+* Las tareas del proyecto serán asignadas dependiendo del perfil y los conocimientos de cada integrante.
+* Actualizar semanalmente los planeadores 
  
 
 ## METODOLOGÍA 
