@@ -1,11 +1,24 @@
-### EQUIPO:    4BIDDEN
+## Generalidades 
 
-Integrantes
+DermoSolutions es una solucíón de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. Contará con 3 componentes BackEnd, FrontEnd Web y App para android. 
 
+## Objetivo 
 
-|Nombre              | Correo                      |
-|--------------------|-----------------------------|
-|Albeiro Cuadrado    | a.cuadrado@uniandes.edu.co   |
-|Giovanny Briceño  | g.briceno@uniandes.edu.co    | 
-|Cesar Chembi    | c.chembi@uniandes.edu.co   |
-|Juan Acevedo        | j.acevedob@uniandes.edu.co    | 
+Apoyar a pacientes con problemas dermatológicos en el diagnóstico y tratamiento de lesiones dermatológicas, así como en la localización de dermatólogos especializados cercanos a las zonas en las que habita un paciente, cuando sea posible
+
+## Descripción 
+
+Aplicación WEB y versión para dispositivos móviles de la aplicación **DermoSolutions**. 
+
+### Generalidades técnicas
+
+Se usarán los lenguajes y motor de base de datos: 
+
+* Python
+* Nest
+* Angular
+* Kothlin
+* Xpress
+* PostgreSQL
+* Se adicionarán componentes según el avance del proyecto y las necesidades de momento. 
+
