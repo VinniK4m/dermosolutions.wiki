@@ -1,4 +1,4 @@
-## Generalidades 
+## Generalidades **DERMOSOLUTIONS**
 
 DermoSolutions es una solucíón de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. Contará con 3 componentes BackEnd, FrontEnd Web y App para android. 
 
