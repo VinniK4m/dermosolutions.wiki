@@ -1,16 +1,23 @@
 ## Generalidades 
 
+DermoSolutions es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. 
+
 ## Objetivo 
 
-El reto principal con la versión móvil de **Vinilos** es replicar la funcionalidad existente, teniendo en cuenta las restricciones de diseño que imponen los dispositivos móviles a nivel de hardware, políticas del sistema operativo Android y su modelo de programación.
+Apoyar a pacientes con problemas dermatológicos en el diagnóstico y tratamiento de lesiones dermatológicas, así como en la localización de dermatólogos especializados cercanos a las zonas en las que habita un paciente, cuando sea posible
 
 ## Descripción 
 
-Crear la versión para dispositivos móviles de la aplicación **Vinilos**. Queremos aprovechar su experiencia previa en desarrollo de aplicaciones. En esa medida, para la versión móvil se usará una API REST que está previamente desarrollada y es muy similar a la API que estamos usando en la versión web de Vinilos. 
+Aplicación WEB y versión para dispositivos móviles de la aplicación **DermoSolutions**. 
 
 Requerimientos: 
 
-1. Kothlin
-2. Android
-3. Xpress
-4. Kraken
+* Python
+* Nest
+* Angular
+* Kothlin
+* Android
+* Xpress
+* PostgreSQL
+* Se adicionarán componentes según el avance del proyecto y las necesidades de momento. 
+
