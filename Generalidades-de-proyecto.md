@@ -1,6 +1,6 @@
 ## Generalidades 
 
-DermoSolutions es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. 
+DermoSolutions es una solucíón de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. Contará con 3 componentes BackEnd, FrontEnd Web y App para android. 
 
 ## Objetivo 
 
@@ -10,13 +10,14 @@ Apoyar a pacientes con problemas dermatológicos en el diagnóstico y tratamient
 
 Aplicación WEB y versión para dispositivos móviles de la aplicación **DermoSolutions**. 
 
-Requerimientos: 
+### Generalidades técnicas
+
+Se usarán los lenguajes y motor de base de datos: 
 
 * Python
 * Nest
 * Angular
 * Kothlin
-* Android
 * Xpress
 * PostgreSQL
 * Se adicionarán componentes según el avance del proyecto y las necesidades de momento. 
