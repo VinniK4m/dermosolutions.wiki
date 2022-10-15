@@ -10,14 +10,11 @@
 * Cada integrante procurará entregar sus tareas asignadas con los estándares mínimos de calidad.
 * Cada integrante procurará comunicarse de manera respetuosa con los integrantes del equipo.
 * Las tareas del proyecto serán asignadas dependiendo del perfil y los conocimientos de cada integrante.
-* Actualizar semanalmente los planeadores 
+* Actualizar semanalmente la gestión del proyecto en el aplicativo Jira y/o github según la fase del mismo. 
  
 
 ## METODOLOGÍA 
-
  
-* Como marco de trabajo se usará XP
-* Las reuniones de seguimiento se realizarán los lunes y jueves a las 10:00 pm, usando como medio de comunicación Google Meet o Microsoft Teams. El sábado se realizará la reunión sábados después de las 4:00pm. 
-
-* Para las reuniones de seguimientos se realizará un acta de seguimiento que se alojará en la wiki del proyecto. Para la gestión de las tareas es utilizaran el tablero de Kanban de Github (Evaluando la limitación del burndown chart) 
+* Las reuniones de seguimiento se realizarán los martes y sábados a las 10:00  y 9:00 pm respectivamente, usando como medio de comunicación Microsoft Teams. 
+* Para las reuniones de seguimientos se realizará un acta de seguimiento que se alojará en la wiki del proyecto. Para la gestión de las tareas es utilizaran el tablero de Kanban de Github
 * Las reglas de uso del repositorio están en el [Flujo de trabajo](Flujo-de-trabajo)
