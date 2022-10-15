@@ -6,7 +6,7 @@ DermoSolutions es una solucíón de base tecnológica que desea incursionar en e
 
 Apoyar a pacientes con problemas dermatológicos en el diagnóstico y tratamiento de lesiones dermatológicas, así como en la localización de dermatólogos especializados cercanos a las zonas en las que habita un paciente, cuando sea posible
 
-## Descripción 
+## Gestión del proyecto
 
 Se utilizará Jira en el link [aqui](https://dermoapp-g3.atlassian.net/jira/software/projects/DERMOAPP/boards/1) para gestión del proyecto y el Git para la gestión del desarrollo [aqui](https://github.com/users/VinniK4m/projects/1/views/1?layout=board). 
 
