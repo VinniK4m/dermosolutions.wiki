@@ -8,7 +8,7 @@ Apoyar a pacientes con problemas dermatológicos en el diagnóstico y tratamient
 
 ## Descripción 
 
-Se utilizará Jira en el link (Aqui)[https://dermoapp-g3.atlassian.net/jira/software/projects/DERMOAPP/boards/1] para gestión del proyecto y el Git para la gestión del desarrollo. 
+Se utilizará Jira en el link [aqui](https://dermoapp-g3.atlassian.net/jira/software/projects/DERMOAPP/boards/1) para gestión del proyecto y el Git para la gestión del desarrollo. 
 
 ## Aplicaciones de seguimiento
 
