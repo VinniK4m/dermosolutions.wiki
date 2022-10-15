@@ -14,10 +14,10 @@
 |main    | Rama con el código fuente de las funcionalidades entregadas al cliente   |
 |release/0.1  | Esta rama contiene la versión estable del Sprint 1.   |
 |develop  | Rama donde se integran los cambios realizados en cada feature por los desarrolladores del equipo. |
-|feature/CF01   | Rama feature que contiene la implementación de la historia de usuario CF01 correspondiente al Sprint 1  |
-|feature/CF02   | Rama feature que contiene la implementación de la historia de usuario CF02 correspondiente al Sprint 1  |
-|feature/CF03   | Rama feature que contiene la implementación de la historia de usuario CF03 correspondiente al Sprint 1  |
-|feature/F01   | Rama feature que contiene la implementación de la historia de usuario F01 correspondiente al Sprint 1  |
+|feature/CF01   | Rama feature que contiene la implementación de la historia de usuario CF01  |
+|feature/CF02   | Rama feature que contiene la implementación de la historia de usuario CF02 |
+|feature/CF03   | Rama feature que contiene la implementación de la historia de usuario CF03  |
+|feature/F01   | Rama feature que contiene la implementación de la historia de usuario F01  |
 
 
 ### Flujo
