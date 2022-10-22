@@ -44,7 +44,9 @@
 |Código	| Nombre	| Descripción	| Responsable                        |
 |--------------------|-----------------------------|--------------------|-----------------------------|
 | HU001   | Consultar historia clínica del paciente     |Como médico quiero poder consultar la historia clínica de un paciente y esta información esté disponible el 99,999% del tiempo, incluyendo las imágenes de sus problemas dermatológicos, para que cuando desee realizar un diagnóstico pueda ver la información del paciente en el momento que es requerida.  | Médico |
-
+| HU002   | Consultar historia clínica del paciente     |Como médico quiero poder consultar la historia clínica de un paciente y esta información esté disponible el 99,999% del tiempo, incluyendo las imágenes de sus problemas dermatológicos, para que cuando desee realizar un diagnóstico pueda ver la información del paciente en el momento que es requerida.  | Médico |
+| HU003   | Consultar historia clínica del paciente     |Como médico quiero poder consultar la historia clínica de un paciente y esta información esté disponible el 99,999% del tiempo, incluyendo las imágenes de sus problemas dermatológicos, para que cuando desee realizar un diagnóstico pueda ver la información del paciente en el momento que es requerida.  | Médico |
+| HU004   | Consultar historia clínica del paciente     |Como médico quiero poder consultar la historia clínica de un paciente y esta información esté disponible el 99,999% del tiempo, incluyendo las imágenes de sus problemas dermatológicos, para que cuando desee realizar un diagnóstico pueda ver la información del paciente en el momento que es requerida.  | Médico |
 
 #### Backlog de arquitectura 
 
