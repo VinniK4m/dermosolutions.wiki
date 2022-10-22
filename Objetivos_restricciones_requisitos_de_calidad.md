@@ -45,3 +45,8 @@
 
 #### Backlog de arquitectura 
 
+|Atributo de Calidad      | Estimulo    | Atributo de Calidad      | Estimulo                     |
+|--------------------|-----------------------------|--------------------|-----------------------------|
+| Disponibilidad   | Opción consultar historia clínica del paciente     |Visualización de la historia clínica del paciente    | Disponibilidad del sistema 99.9999% |
+
+
