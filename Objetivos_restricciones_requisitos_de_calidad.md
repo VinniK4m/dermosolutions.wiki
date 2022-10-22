@@ -51,7 +51,13 @@
 | HU006   | Realizar registro del médico en la aplicación DermoSolutions    |Como médico quiero poder registrarme en la aplicación DermoSolutions, la aplicación debe estar disponible el 99.999% de las veces, para poder iniciar con el proceso de diagnóstico en la aplicación.  | Médico |
 | HU007   | Solicita o libera el caso de un paciente    |Como médico quiero poder solicitar o liberar un caso de un paciente en menos de 5 segundos, para permitir a otros médicos tomar el caso.  | Médico |
 | HU008   | Consulta reportes con filtro predeterminados    |Como Médico quiero poder acceder a los reportes asignados en menos de 5 segundos, para poder visualizar los pacientes que tengo pendientes de diagnóstico y poder continuar con el propósito de la solución.  | Médico |
-| HU009   | Registro y aceptación de términos del paciente en DermoSolutions    |Como paciente quiero poder registrarme en la aplicación DermoSolutions, la aplicación debe estar disponible el 99.999% de las veces, para poder realizar mi registro sin ningún tipo de inconvenientes de disponibilidad del software.  | Médico |
+| HU009   | Registro y aceptación de términos del paciente en DermoSolutions    |Como paciente quiero poder registrarme en la aplicación DermoSolutions, la aplicación debe estar disponible el 99.999% de las veces, para poder realizar mi registro sin ningún tipo de inconvenientes de disponibilidad del software.  | Paciente |
+| HU010   | Permitir consultar a los pacientes, el médico especialista que tiene a cargo su caso    |Como Paciente quiero poder consultar el perfil del médico que tomo mi caso en menos de 5 segundos, para saber que experiencia, estudios y certificación tiene el médico.  | Paciente |
+| HU011   | Permitir al paciente crear un perfil de usuario    |Como paciente quiero poder crear mi perfil en la aplicación y registrarla en menos de 5 segundos, para que los médicos puedan ver mi perfil asociado a mi caso dermatológico.  | Paciente|
+| HU012   | Permitir al usuario crear un perfil dermatológico    |Como paciente quiero poder crear mi perfil dermatológico en la aplicación y registrarla en menos de 5 segundos, para que los médicos puedan ver mi perfil asociado a mi caso dermatológico.  | Paciente|
+
+| HU013   | El paciente puede solicitar un diagnóstico automático    |Como paciente quiero poder solicitar mi diagnostico automático con un porcentaje del 90% de los datos recibidos se puedan interpretan correctamente, para poder iniciar cuanto antes mi proceso de recuperación.  | Paciente|
+
 #### Backlog de arquitectura 
 
 |Atributo de Calidad      | Estímulo    | Respuesta      | Medida de la Respuesta                     |
