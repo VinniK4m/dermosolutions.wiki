@@ -10,14 +10,19 @@
 #### Al menos 2 restricciones de negocio (2 puntos)  
 
 • El presupuesto de tecnología para el diseño e implementación de la solución es de USD$1.5
+
 • La arquitectura y diseño de la solución deberá estar terminada en 7 semanas
  
 #### Al menos 2 restricciones de tecnología (2 puntos)  
  
 • El diseño y la implementación de la solución no debe superar las 15 semanas 
+
 • Se cuenta con 4 ingenieros de desarrollo trabajando en total 48 horas semanales 
-• La aplicación final debe tener funcionalidades implementadas tanto para el médico (aplicación web) como para el paciente (aplicación móvil) 
+
+• La aplicación final debe tener funcionalidades implementadas tanto para el médico (aplicación web) como para el paciente (aplicación móvil)
+ 
 • La aplicación debe tener la funcionalidad de diagnósticos automáticos, y de igual manera contar con la funcionalidad de diagnósticos realizados por médicos 
+
 • La aplicación debe estar implementada en los lenguajes Python, nest.js, Angular, Kotlin 
  
 ####	Al menos 2 requisitos de calidad (4 puntos)  
