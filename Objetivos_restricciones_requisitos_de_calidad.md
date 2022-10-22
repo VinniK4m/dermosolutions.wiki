@@ -33,3 +33,10 @@
 • (Seguridad) El sistema debe garantizar que todos los datos enviados y almacenados no sean adulterados o modificados (100% deben viajar encriptados y con autorización) 
 
 • (Seguridad) El sistema debe garantizar la confidencialidad de la información de los pacientes y no permitir la divulgación no autorizada de los mismos (100% deben estar autorizados) 
+
+#### Historias de Usuario
+
+
+
+#### Backlog de arquitectura 
+
