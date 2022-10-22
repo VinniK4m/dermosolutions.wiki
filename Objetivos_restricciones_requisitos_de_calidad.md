@@ -1,1 +1,34 @@
-prueba
+#### 2.	Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en la plataforma escogida (DevOps, Jira, GitHub) 
+
+
+#### Al menos 2 objetivos (2 puntos)  
+ 
+•	Se plantea proveer una plataforma tecnológica que le permita a pacientes del área de la dermatología ubicados en cualquier región geográfica, tener acceso a la consulta y diagnóstico, de su tratamiento por parte de un médico especialista dermatológico totalmente en línea. Se espera consolidar la aplicación con más de 1000 pacientes registrados y 200 médicos en el plazo de un año. 
+ 
+•	Incrementar en un 20% la cobertura de tratamientos dermatológicos en personas que no tienen acceso a un especialista por problemas de ubicación geográfica en los próximos 6 meses. 
+ 
+#### Al menos 2 restricciones de negocio (2 puntos)  
+
+
+•	La integración con todos los sistemas de información de las nuevas empresas en máximo 4 meses
+•	El presupuesto de tecnología para el diseño e implementación de la solución es de USD$1.5
+•	La arquitectura y diseño de la solución deberá estar terminada en 7 semanas
+
+
+ 
+#### Al menos 2 restricciones de tecnología (2 puntos)  
+ 
+•	El diseño y la implementación de la solución no debe superar las 15 semanas 
+•	Se cuenta con 4 ingenieros de desarrollo trabajando en total 48 horas semanales 
+•	La aplicación final debe tener funcionalidades implementadas tanto para el médico (aplicación web) como para el paciente (aplicación móvil) 
+•	La aplicación debe tener la funcionalidad de diagnósticos automáticos, y de igual manera contar con la funcionalidad de diagnósticos realizados por médicos 
+•	La aplicación debe estar implementada en los lenguajes Python, nest.js, Angular, Kotlin 
+ 
+####	Al menos 2 requisitos de calidad (4 puntos)  
+ 
+•	(Desempeño/Latencia) Se espera que una vez el paciente envíe un diagnóstico automático, pueda recibir los resultados en menos de 4 segundos 
+•	(Desempeño/Escalabilidad) Se espera que el sistema pueda iniciar operación con 1000 pacientes, y crezca en 10% mensual durante los siguientes 3 años 
+•	(interoperabilidad) (habilidad de dos sistemas de Intercambiar información e interpretar correctamente) El sistema debe poder interactuar con diferentes servicios de Ontologías y modelos analíticos sin cambios en el software, sólo mediante cambios en la configuración (El 100 % de los datos de en la de las interfaces expuestas es recibido) (90% de los datos recibidos se interpretan correctamente, 10% voy a solicitar que me reenvíen la información debido a que no lo entendí) 
+•	(Disponibilidad) El sistema debe estar disponible 7x24x365 (degradación del servicio, detección de fallas) los 99 
+•	(Seguridad) El sistema debe garantizar que todos los datos enviados y almacenados no sean adulterados o modificados (100% deben viajar encriptados y con autorización) 
+•	(Seguridad) El sistema debe garantizar la confidencialidad de la información de los pacientes y no permitir la divulgación no autorizada de los mismos (100% deben estar autorizados) 
