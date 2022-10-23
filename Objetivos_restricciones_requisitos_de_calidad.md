@@ -11,7 +11,7 @@
  
 #### Al menos 2 restricciones de negocio  
 
-• El presupuesto de tecnología para el diseño e implementación de la solución es de USD$1.5
+• El presupuesto de tecnología para el diseño e implementación de la solución es de 70 millones de pesos
 
 • La arquitectura y diseño de la solución deberá estar terminada en 7 semanas
  
