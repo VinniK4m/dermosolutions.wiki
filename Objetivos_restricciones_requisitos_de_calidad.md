@@ -84,7 +84,7 @@
 | Disponibilidad   | Opción consultar historia clínica del paciente     |Visualización de la historia clínica del paciente    | Disponibilidad del sistema 99.9999% |
 |Latencia	|Opción grabar historia clínica del paciente |	Correcto registro de la  historia clínica del paciente 	|En menos de 5 segundos por registro|
 |Latencia	|Opción visualizar información del caso del paciente 	|Visualización completa de la información enviada por el paciente relacionada a su caso |	En menos de 5 segundos por paciente|
-|Seguridad|	Opción registro de información personal del médico. |El Registro de la información se debe realizar por el médico autenticado y autorizado para realizar el registro|	 	100% de los usuarios deben estar autenticados y autorizados para registrar información|
+|Seguridad|	Opción registro de información personal del médico. |Visualizar la información registrada por el médico autenticado y autorizado|	 	100% de los usuarios deben estar autenticados y autorizados para registrar información|
 |Latencia	|Opción registrar diagnóstico del  paciente| 	Visualización del diagnóstico registrado por el médico en el sistema| 	En menos de 5 segundos por paciente|
 |Disponibilidad |Opción registro información del médico|	Correcto registro del médico en la aplicación DermoSolutions.| 	Disponibilidad del sistema 99.9999%|
 |Latencia	|Opción solicitar caso de un paciente| 	El sistema debe asociar el caso al médico que los solicitó y eliminar el caso de la lista de casos disponibles|	En menos de 5 segundos por caso|
