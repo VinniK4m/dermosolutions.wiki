@@ -67,4 +67,6 @@
 |Latencia	|Opción visualizar información del caso del paciente 	|Visualización completa de la información enviada por el paciente relacionada a su caso |	En menos de 5 segundos por paciente|
 |Seguridad|	Opción registro de información personal del médico. ||	 	100% deben estar autorizados|
 |Latencia	|Opción registrar diagnóstico del  paciente| 	Visualización del diagnóstico registrado por el médico en el sistema| 	En menos de 5 segundos por paciente|
-
+|Disponibilidad |Opción registro información del médico|	Correcto registro del médico en la aplicación DermoSolutions.| 	Disponibilidad del sistema 99.9999%|
+|Latencia	|Opción solicitar caso de un paciente| 	El sistema debe asociar el caso al médico que los solicitó y eliminar el caso de la lista de casos disponibles|	En menos de 5 segundos por caso|
+|Latencia	|Opción de reportes pacientes asignados| 	El sistema debe mostrar la lista de pacientes asignados a un médico seleccionado	|El reporte debe mostrar la información en menos de 5 segundos.|
