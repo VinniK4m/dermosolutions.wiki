@@ -87,15 +87,15 @@
 
 |Atributo de Calidad      | Estímulo    | Respuesta      | Medida de la Respuesta                     |
 |--------------------|-----------------------------|--------------------|-----------------------------|
-| Disponibilidad   | Opción consultar historia clínica del paciente     |Visualización de la historia clínica del paciente    | Disponibilidad del sistema 99.9999% |
+| Disponibilidad   | Opción consultar historia clínica del paciente     |Visualización de la historia clínica del paciente    | Disponibilidad del sistema 100% |
 |Latencia	|Opción grabar historia clínica del paciente |	Correcto registro de la  historia clínica del paciente 	|En menos de 5 segundos por registro|
 |Latencia	|Opción visualizar información del caso del paciente 	|Visualización completa de la información enviada por el paciente relacionada a su caso |	En menos de 5 segundos por paciente|
 |Seguridad|	Opción registro de información personal del médico. |Visualizar la información registrada por el médico autenticado y autorizado|	 	100% de los usuarios deben estar autenticados y autorizados para registrar información|
 |Latencia	|Opción registrar diagnóstico del  paciente| 	Visualización del diagnóstico registrado por el médico en el sistema| 	En menos de 5 segundos por paciente|
-|Disponibilidad |Opción registro información del médico|	Correcto registro del médico en la aplicación DermoSolutions.| 	Disponibilidad del sistema 99.9999%|
+|Disponibilidad |Opción registro información del médico|	Correcto registro del médico en la aplicación DermoSolutions.| 	Disponibilidad del sistema 100%|
 |Latencia	|Opción solicitar caso de un paciente| 	El sistema debe asociar el caso al médico que los solicitó y eliminar el caso de la lista de casos disponibles|	En menos de 5 segundos por caso|
 |Latencia	|Opción de reportes pacientes asignados| 	El sistema debe mostrar la lista de pacientes asignados a un médico seleccionado	|El reporte debe mostrar la información en menos de 5 segundos.|
-|Disponibilidad	|Opción registro y aceptación de términos del paciente|	Correcto registro del paciente en la aplicación DermoSolutions.| 	Disponibilidad del sistema en el  momento de realizar el registro 99.9999%|
+|Disponibilidad	|Opción registro y aceptación de términos del paciente|	Correcto registro del paciente en la aplicación DermoSolutions.| 	Disponibilidad del sistema en el  momento de realizar el registro 100%|
 |Latencia	|Opción consultar mi médico especialista| 	El sistema debe mostrar la información del médico que está atendiendo el caso del paciente.	|La información del médico se debe visualizar en menos de 5 segundos|
 |Latencia	|Opción crear perfil de usuario del paciente|	Correcto registro del perfil de usuario del paciente en la aplicación DermoSolutions. |	La información del perfil del paciente se debe registrar en menos de 5 segundos|
 |Latencia	|Opción crear perfil  dermatológico del paciente|	Correcto registro del perfil dermatológico del paciente en la aplicación DermoSolutions.| 	La información del paciente se debe registrar en menos de 5 segundos|
