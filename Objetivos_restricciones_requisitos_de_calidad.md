@@ -3,9 +3,11 @@
 
 #### Al menos 2 objetivos  
  
-• Se plantea proveer una plataforma tecnológica que le permita a pacientes del área de la dermatología ubicados en cualquier región geográfica, tener acceso a la consulta y diagnóstico, de su tratamiento por parte de un médico especialista dermatológico totalmente en línea. Se espera consolidar la aplicación con más de 1000 pacientes registrados y 200 médicos en el plazo de un año. 
+• Se plantea proveer una plataforma tecnológica que le permita a pacientes del área de la dermatología ubicados en cualquier región geográfica, tener acceso a la consulta y diagnóstico, de su tratamiento por parte de un médico especialista dermatológico totalmente en línea. Se espera iniciar operación con 1000 pacientes, y crezca en 10% mensual durante los siguientes 3 años.
+
+
  
-• Incrementar en un 20% la cobertura de tratamientos dermatológicos en personas que no tienen acceso a un especialista por problemas de ubicación geográfica en los próximos 6 meses. 
+• Incrementar en un 5% mensual la cobertura de tratamientos dermatológicos en personas que no tienen acceso a un especialista por problemas de ubicación geográfica en los próximos 6 meses. 
  
 #### Al menos 2 restricciones de negocio  
 
