@@ -21,6 +21,8 @@
  
 
 • El paciente solo podrá interactuar con DermoSolutions mediante la aplicación móvil 
+
+• El médico solo podrá interactuar con DermoSolutions mediante la aplicación web
  
 • La aplicación debe tener la funcionalidad de diagnósticos automáticos, y de igual manera contar con la funcionalidad de diagnósticos realizados por médicos 
 
