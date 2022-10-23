@@ -17,7 +17,7 @@
  
 #### Al menos 2 restricciones de tecnología  
  
-• El diseño y la implementación de la solución no debe superar las 15 semanas 
+• El diseño y la implementación de la solución no debe superar las 7 semanas 
 
 • Se cuenta con 4 ingenieros de desarrollo trabajando en total 48 horas semanales 
 
@@ -33,7 +33,7 @@
 
 • (Desempeño/Escalabilidad) Se espera que el sistema pueda iniciar operación con 1000 pacientes, y crezca en 10% mensual durante los siguientes 3 años 
 
-• (interoperabilidad) (habilidad de dos sistemas de Intercambiar información e interpretar correctamente) El sistema debe poder interactuar con diferentes servicios de Ontologías y modelos analíticos sin cambios en el software, sólo mediante cambios en la configuración (90% de los datos recibidos se deben poder interpretan correctamente, 10% se solicita voy a solicitar que me reenvíen la información debido a que no lo entendí) 
+• (interoperabilidad) (habilidad de dos sistemas de Intercambiar información e interpretar correctamente) El sistema debe poder interactuar con diferentes servicios de Ontologías y modelos analíticos sin cambios en el software, sólo mediante cambios en la configuración (90% de los datos recibidos se deben poder interpretan correctamente, 10% se solicita que me reenvíen la información debido a que no fue posible interpretarla) 
 
 • (Disponibilidad) El sistema debe estar disponible 7x24x365 (degradación del servicio, detección de fallas) los 99.9999%
 
@@ -84,7 +84,7 @@
 | Disponibilidad   | Opción consultar historia clínica del paciente     |Visualización de la historia clínica del paciente    | Disponibilidad del sistema 99.9999% |
 |Latencia	|Opción grabar historia clínica del paciente |	Correcto registro de la  historia clínica del paciente 	|En menos de 5 segundos por registro|
 |Latencia	|Opción visualizar información del caso del paciente 	|Visualización completa de la información enviada por el paciente relacionada a su caso |	En menos de 5 segundos por paciente|
-|Seguridad|	Opción registro de información personal del médico. ||	 	100% deben estar autorizados|
+|Seguridad|	Opción registro de información personal del médico. |El Registro de la información se debe realizar por el médico autenticado y autorizado para realizar el registro|	 	100% deben estar autorizados|
 |Latencia	|Opción registrar diagnóstico del  paciente| 	Visualización del diagnóstico registrado por el médico en el sistema| 	En menos de 5 segundos por paciente|
 |Disponibilidad |Opción registro información del médico|	Correcto registro del médico en la aplicación DermoSolutions.| 	Disponibilidad del sistema 99.9999%|
 |Latencia	|Opción solicitar caso de un paciente| 	El sistema debe asociar el caso al médico que los solicitó y eliminar el caso de la lista de casos disponibles|	En menos de 5 segundos por caso|
