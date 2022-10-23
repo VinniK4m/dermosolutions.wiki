@@ -22,7 +22,7 @@ En el siguiente enlace se puede encontrar el diagrama EDT realizado en la herram
 
 ### **2. Entendimiento y establecimiento de los requerimientos del producto**
  
->**2.1. Definición de los requerimientos de usuario**
+>2.1. Definición de los requerimientos de usuario
 
 >>2.1.1. Creación del documento de requerimientos de usuario
 
@@ -81,7 +81,7 @@ En el siguiente enlace se puede encontrar el diagrama EDT realizado en la herram
  
 ### **6. Implementación de funcionalidades**
  
->**6.1. Fase de inicio**
+>6.1. Fase de inicio
 
 >>6.1.1. Definición del alcance técnico
 
@@ -90,7 +90,7 @@ En el siguiente enlace se puede encontrar el diagrama EDT realizado en la herram
 
 >>6.1.4. Definición inicial de arquitectura de las soluciones
   
->**6.2. Sprint 01**
+>6.2. Sprint 01
 
 >>6.2.1. Planeación del Sprint 
 
@@ -103,7 +103,7 @@ En el siguiente enlace se puede encontrar el diagrama EDT realizado en la herram
 >>6.2.5. Retrospectiva 
     
 
->**6.3. Sprint 02**
+>6.3. Sprint 02
 
 >>6.3.1. Planeación del Sprint 
 
@@ -115,7 +115,7 @@ En el siguiente enlace se puede encontrar el diagrama EDT realizado en la herram
 
 >>6.3.5. Retrospectiva 
   
->**6.4. Sprint 03** 
+>6.4. Sprint 03
 
 >>6.4.1. Planeación del Sprint 
 
