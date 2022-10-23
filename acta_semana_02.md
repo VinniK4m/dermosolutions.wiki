@@ -28,6 +28,8 @@ Después de discutir sobre el alcance de cada uno, se realiza la asignación par
 [3] Actualización del Jira
 - Se revisa el tablero de JIRA con las tareas de la semana, se realizan las definiciones y asignaciones. Cada integrante se compromete a actualizar las tareas asignadas en el tablero, 
 
+[4] Finalización
+Se finaliza la reunión, se programa reunión para el día sábado para revisar los documentos asignados. Así mismo se crea la carpeta compartida para disponer los documentos. Al terminarlo se deben ubicar en la WIKI.
 
 ### Tareas en curso
 | Tareas| Detalle | Estado |Encargado| 
