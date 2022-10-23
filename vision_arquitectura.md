@@ -13,4 +13,4 @@ Finalmente se presentan los Modelos:
 * de Despliegue
 * de Componentes
 
-El documento se puede descargar [Aquí -> Documento Visión de Arquitectura.pdf](https://github.com/VinniK4m/dermosolutions/files/9846834/04.Vision.de.Arquitectura.pdf)
+El documento se puede descargar [Aquí -> Documento Visión de Arquitectura.pdf](https://github.com/VinniK4m/dermosolutions/files/9847662/04.Vision.de.Arquitectura.pdf) 
