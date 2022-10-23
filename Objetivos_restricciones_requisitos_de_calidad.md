@@ -55,8 +55,8 @@
 | HU010   | Permitir consultar a los pacientes, el médico especialista que tiene a cargo su caso    |Como Paciente quiero poder consultar el perfil del médico que tomo mi caso en menos de 5 segundos, para saber que experiencia, estudios y certificación tiene el médico.  | Paciente |
 | HU011   | Permitir al paciente crear un perfil de usuario    |Como paciente quiero poder crear mi perfil en la aplicación y registrarla en menos de 5 segundos, para que los médicos puedan ver mi perfil asociado a mi caso dermatológico.  | Paciente|
 | HU012   | Permitir al usuario crear un perfil dermatológico    |Como paciente quiero poder crear mi perfil dermatológico en la aplicación y registrarla en menos de 5 segundos, para que los médicos puedan ver mi perfil asociado a mi caso dermatológico.  | Paciente|
-
 | HU013   | El paciente puede solicitar un diagnóstico automático    |Como paciente quiero poder solicitar mi diagnostico automático con un porcentaje del 90% de los datos recibidos se puedan interpretan correctamente, para poder iniciar cuanto antes mi proceso de recuperación.  | Paciente|
+| HU014   | Envío de información del paciente a un diagnóstico externo    |Como Paciente quiero poder enviar mi información en el servicio de diagnóstico automático asegurando que el 100% de la información deben viajar encriptada y con autorización, para estar seguro de que mi información no va a ser alternada por personas externas al proceso.  | Paciente|
 
 #### Backlog de arquitectura 
 
