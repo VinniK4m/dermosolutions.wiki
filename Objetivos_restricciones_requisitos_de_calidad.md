@@ -14,12 +14,11 @@
 • El presupuesto de tecnología para el diseño e implementación de la solución es de 70 millones de pesos
 
 • La arquitectura y diseño de la solución deberá estar terminada en 7 semanas
+
+• Se cuenta con 4 ingenieros de desarrollo trabajando en total 48 horas semanales 
  
 #### Al menos 2 restricciones de tecnología  
  
-• El diseño y la implementación de la solución no debe superar las 7 semanas 
-
-• Se cuenta con 4 ingenieros de desarrollo trabajando en total 48 horas semanales 
 
 • La aplicación final debe tener funcionalidades implementadas tanto para el médico (aplicación web) como para el paciente (aplicación móvil)
  
