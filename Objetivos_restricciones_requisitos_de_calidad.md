@@ -73,3 +73,7 @@
 |Disponibilidad	|Opción registro y aceptación de términos del paciente|	Correcto registro del paciente en la aplicación DermoSolutions.| 	Disponibilidad del sistema en el  momento de realizar el registro 99.9999%|
 |Latencia	|Opción consultar mi médico especialista| 	El sistema debe mostrar la información del médico que está atendiendo el caso del paciente.	|La información del médico se debe visualizar en menos de 5 segundos|
 |Latencia	|Opción crear perfil de usuario del paciente|	Correcto registro del perfil de usuario del paciente en la aplicación DermoSolutions. |	La información del perfil del paciente se debe registrar en menos de 5 segundos|
+|Latencia	|Opción crear perfil  dermatológico del paciente|	Correcto registro del perfil dermatológico del paciente en la aplicación DermoSolutions.| 	La información del paciente se debe registrar en menos de 5 segundos|
+|Interoperabilidad	|Opción solicitar diagnostico automático|	Respuesta del diagnóstico automático que permita interpretar correctamente los resultados 	|El 90 % de los datos recibidos se deben poder interpretar correctamente, se admite un 10 de información que no se recibió o no se pudo interpretar correctamente|
+|Seguridad	|Opción solicitar diagnostico automático|	Respuesta del diagnóstico automático con total confidencialidad	|El 100 % de los datos enviados  deben viajar encriptados y con autorización
+|Latencia|	Opción de reportes médicos asignados |	El sistema debe mostrar el médico asignado a un paciente determinado|	El reporte debe mostrar la información en menos de 5 segundos.|
