@@ -20,7 +20,7 @@
 #### Al menos 2 restricciones de tecnología  
  
 
-• La aplicación final debe tener funcionalidades implementadas tanto para el médico (aplicación web) como para el paciente (aplicación móvil)
+• El paciente solo podrá interactuar con DermoSolutions mediante la aplicación móvil 
  
 • La aplicación debe tener la funcionalidad de diagnósticos automáticos, y de igual manera contar con la funcionalidad de diagnósticos realizados por médicos 
 
