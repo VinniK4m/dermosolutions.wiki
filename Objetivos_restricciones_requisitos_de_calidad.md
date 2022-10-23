@@ -39,6 +39,23 @@
 
 • (Seguridad) El sistema debe garantizar la confidencialidad de la información de los pacientes y no permitir la divulgación no autorizada de los mismos (100% deben estar autorizados) 
 
+#### Épicas
+
+|Épica| 
+|--------------------|
+|Gestionar Pacientes|
+|Administrar Datos Médico|
+|Gestión de un Caso|
+|Reclamación Caso|
+|Gestión Médico|
+|Módulo Reportes|
+|Aceptar Términos|
+|Gestión de Consultas|
+|Gestión de Perfil de Usuario|
+|Gestión de Ontología|
+
+
+
 #### Historias de Usuario
 
 |Código	| Nombre	| Descripción	| Responsable                        |
