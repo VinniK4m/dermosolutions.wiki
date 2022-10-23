@@ -2,7 +2,7 @@
 
 | Fecha/hora Inicio| Fecha/hora Fin |  Documentador |
 |------------------------|--------------|------|
-|29/10/2021 10:15 pm| 29/10/2021 10:40 pm | Giovanni Briceño|
+|4/10/2022 10:15 pm| 4/10/2022 10:40 pm | Giovanni Briceño|
 
 ### Participantes
 - [X] Cesar Chembi 
@@ -10,15 +10,15 @@
 - [X] Giovanni Briceño
 - [X] Albeiro Cuadrado
 
-Se reunió el grupo vía Meet para revisar los temas pendientes, tratados en la reunión del Lunes 25/10/2021
+Se reunió el grupo vía Meet para revisar los temas de inicio de semana. 
 
 ### Temas a tratar
-[1] Avance Sprint 1
+[1] ALCANCE GENERAL DEL PROYECTO
 - Comenta César que se reunió con Giovanni para construir el documento de arquitectura y se encuentra en un 90%, sugirió presentarlo en la sesión del viernes en la mañana. Giovanni comenta que en dicha reunión se pudo presentar recibiendo comentarios del tutor Camilo Escobar. 
 Juan informa que creo el documento de plan de pruebas basado en una plantilla y esta en un 80%. Esta tarea se trabajo en conjunto con Albeiro. 
 Estos documentos se están trabajando en un directorio compartido en onedrive. Los grupos se comprometen a terminarlos para el día domingo 31/10/2021
 
-[2] Comentarios del Inception   
+[2] ENTREGABLES SEMANA 1   
 - César: comenta sobre los comentarios que fueron realizados por el tutor y aclaramos:
 - Cometario: "las tareas están asignadas a las iteraciones" cero puntos. Se converso y se concluye que las tareas si están asignadas a las iteraciones [Ver historias sprint 1](https://github.com/VinniK4m/Vinilos/wiki/Historias-de-usuario-S1) y se detallan con tareas específicas [Ver historia 1](https://github.com/VinniK4m/Vinilos/issues/1) 
 Ver imagen 
@@ -34,9 +34,7 @@ Ver imagen
 ### Tareas en curso
 | Tareas| Detalle | Estado |Encargado| 
 |------------------------|--------------|--------------|--------------|
-| Documento de Arquitectura. | Se trabajo en grupo se tiene adelantado. Fecha de la reunión 28/10/2021 | EN EJECUCION| Giovanni / Cesar |
-| Documento de pruebas | Se realizó reunión y se construye primer  el prototipo usando la herramienta  Fecha de la reunión 28/10/2021 | EN EJECUCION| Juan / Albeiro|
-| Tutoriales. | El equipo trabajó de manera independiente en los tutoriales de API Rest desde Kotlin.   | FINALIZADO| Equipo|
+| Documento de Acta de constitución. | Se trabajo en grupo se tiene adelantado. Fecha de la reunión 28/10/2021 | EN EJECUCION| Giovanni / Cesar |
 
 ### Compromisos
 | Tareas| Encargado| 
