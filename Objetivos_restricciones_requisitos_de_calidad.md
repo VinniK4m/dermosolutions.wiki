@@ -78,6 +78,11 @@
 | HU013   | El paciente puede solicitar un diagnóstico automático    |Como paciente quiero poder solicitar mi diagnostico automático con un porcentaje del 90% de los datos recibidos se puedan interpretan correctamente, para poder iniciar cuanto antes mi proceso de recuperación.  | Paciente|
 | HU014   | Envío de información del paciente a un diagnóstico externo    |Como Paciente quiero poder enviar mi información en el servicio de diagnóstico automático asegurando que el 100% de la información deben viajar encriptada y con autorización, para estar seguro de que mi información no va a ser alternada por personas externas al proceso.  | Paciente|
 
+
+| HU015   | Aceptación o Rechazo del Diagnostico por parte del paciente    |Como Paciente quiero poder aceptar o rechazar el diagnostico que me fue enviado, para poder aceptar enviar mi información en el servicio de diagnóstico automático asegurando que el 100% de la información deben viajar encriptada y con autorización, para estar seguro de que mi información no va a ser alternada por personas externas al proceso.  | Paciente|
+
+| HU016   | Envío de información del paciente a un diagnóstico externo    |Como Paciente quiero poder enviar mi información en el servicio de diagnóstico automático asegurando que el 100% de la información deben viajar encriptada y con autorización, para estar seguro de que mi información no va a ser alternada por personas externas al proceso.  | Paciente|
+
 #### Backlog de arquitectura 
 
 |Atributo de Calidad      | Estímulo    | Respuesta      | Medida de la Respuesta                     |
