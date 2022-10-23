@@ -65,6 +65,6 @@
 | Disponibilidad   | Opción consultar historia clínica del paciente     |Visualización de la historia clínica del paciente    | Disponibilidad del sistema 99.9999% |
 |Latencia	|Opción grabar historia clínica del paciente |	Correcto registro de la  historia clínica del paciente 	|En menos de 5 segundos por registro|
 |Latencia	|Opción visualizar información del caso del paciente 	|Visualización completa de la información enviada por el paciente relacionada a su caso |	En menos de 5 segundos por paciente|
-|seguridad|	Opción registro de información personal del médico. ||	 	100% deben estar autorizados|
-
+|Seguridad|	Opción registro de información personal del médico. ||	 	100% deben estar autorizados|
+|Latencia	|Opción registrar diagnóstico del  paciente| 	Visualización del diagnóstico registrado por el médico en el sistema| 	En menos de 5 segundos por paciente|
 
