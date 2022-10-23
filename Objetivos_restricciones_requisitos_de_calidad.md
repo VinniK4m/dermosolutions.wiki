@@ -77,8 +77,13 @@
 | HU012   | Permitir al usuario crear un perfil dermatológico    |Como paciente quiero poder crear mi perfil dermatológico en la aplicación y registrarla en menos de 5 segundos, para que los médicos puedan ver mi perfil asociado a mi caso dermatológico.  | Paciente|
 | HU013   | El paciente puede solicitar un diagnóstico automático    |Como paciente quiero poder solicitar mi diagnostico automático con un porcentaje del 90% de los datos recibidos se puedan interpretan correctamente, para poder iniciar cuanto antes mi proceso de recuperación.  | Paciente|
 | HU014   | Envío de información del paciente a un diagnóstico externo    |Como Paciente quiero poder enviar mi información en el servicio de diagnóstico automático asegurando que el 100% de la información deben viajar encriptada y con autorización, para estar seguro de que mi información no va a ser alternada por personas externas al proceso.  | Paciente|
-| HU015   | Aceptación o Rechazo del Diagnostico por parte del paciente    |Como Paciente quiero poder aceptar o rechazar el diagnostico que me fue enviado, para poder aceptar enviar mi información en el servicio de diagnóstico automático asegurando que el 100% de la información deben viajar encriptada y con autorización, para estar seguro de que mi información no va a ser alternada por personas externas al proceso.  | Paciente|
-| HU016   | Envío de información del paciente a un diagnóstico externo    |Como Paciente quiero poder enviar mi información en el servicio de diagnóstico automático asegurando que el 100% de la información deben viajar encriptada y con autorización, para estar seguro de que mi información no va a ser alternada por personas externas al proceso.  | Paciente|
+| HU015   | Aceptación o Rechazo del Diagnostico por parte del paciente    |Como Paciente quiero poder aceptar o rechazar el diagnostico que me fue enviado, para que en caso de ser rechazado el diagnostico el problema se vuelva a poner disponible para otros médicos.  | Paciente|
+| HU016   | Envío de inquietudes o reacciones sobre el tratamiento al médico |Como Paciente quiero poder enviar mis inquietudes o reacciones al médico sobre mi tratamiento, para tener claridad sobre dudas o pasos a seguir en mi tratamiento.  | Paciente|
+| HU017   | Registro caso por parte del paciente |Como Paciente quiero poder registrar mi caso dermatológico en la aplicación DermoSolutions, para que mi caso este disponible para ser tomado o rechazado por un médico.  | Paciente|
+| HU018   | Recordatorio sobre los medicamentos que deben ser aplicados por el paciente. |Como Paciente quiero recibir por parte de la aplicación recordatorios sobre los medicamentos o cremas que deba aplicarse el paciente durante el tratamiento, para poder llevar de manera satisfactoria y en los tiempos apropiados mi tratamiento.  | Paciente|
+| HU019   | Visualización de la agenda del médico de los próximos meses. |Como Médico quiero poder visualizar en mi agenda las citas que tengo programadas en los próximos meses, para poder realizar el estudio de los casos y programar el tiempo  .  | Médico|
+
+
 
 #### Backlog de arquitectura 
 
