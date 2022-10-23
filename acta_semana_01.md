@@ -2,7 +2,7 @@
 
 | Fecha/hora Inicio| Fecha/hora Fin |  Documentador |
 |------------------------|--------------|------|
-|4/10/2022 10:15 pm| 4/10/2022 10:40 pm | Giovanni Briceño|
+|8/10/2022 10:15 pm| 8/10/2022 10:40 pm | Giovanni Briceño|
 
 ### Participantes
 - [X] Cesar Chembi 
