@@ -81,8 +81,8 @@
 | HU016   | Envío de inquietudes o reacciones sobre el tratamiento al médico |Como Paciente quiero poder enviar mis inquietudes o reacciones al médico sobre mi tratamiento, para tener claridad sobre dudas o pasos a seguir en mi tratamiento.  | Paciente|
 | HU017   | Registro caso por parte del paciente |Como Paciente quiero poder registrar mi caso dermatológico en la aplicación DermoSolutions, para que mi caso este disponible para ser tomado o rechazado por un médico.  | Paciente|
 | HU018   | Recordatorio sobre los medicamentos que deben ser aplicados por el paciente. |Como Paciente quiero recibir por parte de la aplicación recordatorios sobre los medicamentos o cremas que deba aplicarse el paciente durante el tratamiento, para poder llevar de manera satisfactoria y en los tiempos apropiados mi tratamiento.  | Paciente|
-| HU019   | Visualización de la agenda del médico de los próximos meses. |Como Médico quiero poder visualizar en mi agenda las citas que tengo programadas en los próximos meses, para poder realizar el estudio de los casos y programar el tiempo  .  | Médico|
-
+| HU019   | Visualización de la agenda del médico de los próximos meses. |Como Médico quiero poder visualizar en mi agenda las citas que tengo programadas en los próximos meses, para poder realizar el estudio de los casos y programar de mejor manera el tiempo.  | Médico|
+| HU020   | Generación reportes genéricos para el médico. |Como Médico quiero poder generar reportes a partir de filtros de búsqueda, que permita al médico tener información  general de pacientes, ubicación geográfica de pacientes, casos , diagnósticos, tratamientos, para poder realizar un análisis más completo de todos los factores asociados a un caso dermatológico.  | Médico|
 
 
 #### Backlog de arquitectura 
