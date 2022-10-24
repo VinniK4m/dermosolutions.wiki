@@ -1,7 +1,7 @@
 #### 2.	Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en la plataforma escogida (DevOps, Jira, GitHub) 
 
 
-#### Al menos 2 objetivos  
+### Objetivos  
  
 • Se plantea proveer una plataforma tecnológica que le permita a pacientes del área de la dermatología ubicados en cualquier región geográfica, tener acceso a la consulta y diagnóstico, de su tratamiento por parte de un médico especialista dermatológico totalmente en línea. Se espera iniciar operación con 1000 pacientes, y crezca en 10% mensual durante los siguientes 3 años.
 
@@ -9,7 +9,7 @@
  
 • Incrementar en un 5% mensual la cobertura de tratamientos dermatológicos en personas que no tienen acceso a un especialista por problemas de ubicación geográfica en los próximos 6 meses. 
  
-#### Al menos 2 restricciones de negocio  
+### Restricciones de negocio  
 
 • El presupuesto de tecnología para el diseño e implementación de la solución es de 70 millones de pesos
 
@@ -17,7 +17,7 @@
 
 • Se cuenta con 4 ingenieros de desarrollo trabajando en total 48 horas semanales 
  
-#### Al menos 2 restricciones de tecnología  
+### Restricciones de tecnología  
  
 
 • El paciente solo podrá interactuar con DermoSolutions mediante la aplicación móvil 
@@ -28,7 +28,7 @@
 
 • La aplicación debe estar implementada en los lenguajes Python, nest.js, Angular, Kotlin 
  
-####	Al menos 2 requisitos de calidad  
+### Requisitos de calidad  
  
 • (Desempeño/Latencia) Se espera que una vez el paciente envíe un diagnóstico automático, pueda recibir los resultados en menos de 4 segundos 
 
@@ -36,7 +36,7 @@
 
 • (interoperabilidad) (habilidad de dos sistemas de Intercambiar información e interpretar correctamente) El sistema debe poder interactuar con diferentes servicios de Ontologías y modelos analíticos sin cambios en el software, sólo mediante cambios en la configuración (90% de los datos recibidos se deben poder interpretan correctamente, 10% se solicita que me reenvíen la información debido a que no fue posible interpretarla) 
 
-• (Disponibilidad) El sistema debe estar disponible 7x24x365 (degradación del servicio, detección de fallas) los 99.9999%
+• (Disponibilidad) El sistema debe estar disponible 7x24x365 (degradación del servicio, detección de fallas) los 100% de las veces
 
 • (Seguridad) El sistema debe garantizar que todos los datos enviados y almacenados no sean adulterados o modificados (100% de la información debe viajar encriptada y con autorización) 
 
