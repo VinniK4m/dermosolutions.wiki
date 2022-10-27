@@ -15,6 +15,11 @@
 * [Estrategia de pruebas](documento_estrategia_pruebas)
 * [Visión de arquitectura](vision_arquitectura)
 
+### Semana 03
+* [Hoja de trabajo escenarios de calidad](escenarios_calidad)
+* [Documento con historias de usario](documento_historias_usuario)
+* [Documento Estrategia de pruebas](documento_estrategia_pruebas_v2)
+* [Frameworks y ambientes](frameworks_ambientes)
 
 
 
