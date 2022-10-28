@@ -2,7 +2,21 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HW01](HW01) | Marcar canción como favorita | Como coleccionista quiero poder marcar una canción como favorita para facilitar la búsqueda y obtener mejores resultados | - | 
-| [CF02](CF02) | Desmarcar canción como favorita| Como coleccionista quiero poder desmarcar una canción como favorita para que no aparezca en los primeros lugares de los resultados de una búsqueda | - | 
-| [CF03](CF03) | Buscar canción favorita| Como coleccionista quiero buscar de manera priorizada las canciones  favoritas para acceder de forma fácil y rápida a la información de esta | - | 
-| [F01](F01) | Filtrar canción usando criterios| Como coleccionista quiero filtrar canciones para organizar el listado de mis canciones dependiendo de ciertos criterios | - | 
+| [HW01](HW01) | Registrarme como médico | Como médico quiero poder registrarme en la aplicación DermoSolutions, para poder realizar diagnósticos a los pacientes | - | 
+| [HW02](HW02) | Registrar soportes de autenticidad | Como médico quiero poder cargar los documentos que certifican mi licencia para ejercer como especialista en el ramo de dermatología, para poder diagnosticar pacientes | - | 
+| [HW03](HW03) | Visualizar el listado de casos de pacientes que se hayan relacionado por especialidad y síntomas al médico, para seleccionar alguno y generar diagnóstico | - | 
+| [HW04](HW04) | Visualizar información de un caso clínicos | Como médico quiero visualizar la información de un caso registrado por un paciente, para generar un diagnóstico * tal como su ficha personal y las fotos de las lesiones enviadas *| - | 
+| [HW05](HW05) | Reclamar o liberar un caso | Como médico quiero poder reclamar o liberar un caso que se esta analizando, para diagnosticar o permitir que un colega lo trabaje  | - | 
+| [HW06](HW06) | Registrar el diagnóstico un caso | Como médico quiero poder registrar el diagnóstico de un caso, para que el paciente pueda consultarlo| - | 
+| [HW07](HW07) | Consultar la lista de casos que un médico ha diagnosticado | Como médico quiero listar los casos que he diagnosticado, para consultar la información detallada del mismo| - | 
+| [HW08](HW08) | Consultar la lista de pacientes que un médico ha diagnosticado | Como médico quiero listar los pacientes que he diagnosticado, para consultar la información detallada del mismo| - | 
+| [HW09](HW09) | Consultar la lista de diagnósticos que un médico ha realizado | Como médico quiero listar los diagnósticos que que he realizado, para consultar la información detallada del mismo| - | 
+| [HW10](HW10) | Modificar información personal y/o profesional del médico | Como médico quiero modificar mi información personal y/o profesional, para mantenerla actualizada | - | 
+| [HW11](HW11) | Visualizar la agenda de los próximos meses | Como médico quiero ver la agenda de los próximos meses para programar las consultas a realizar | - |
+| [HW12](HW12) | Consultar un paciente | Como médico quiero buscar un paciente a partir de unos filtros, para detallar la información del mismo, casos y/o diagnósticos | - |
+ 
+
+
+
+Notas para tener en cuenta: 
+1. Cuando un paciente registre de manera automática asigna los posibles médicos que pueden ver los casos. 
