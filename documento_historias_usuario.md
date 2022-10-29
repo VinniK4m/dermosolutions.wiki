@@ -20,3 +20,12 @@
 
 Notas para tener en cuenta: 
 1. Cuando un paciente registre de manera automática asigna los posibles médicos que pueden ver los casos. 
+
+## Listado de historias de usuario APP
+
+| Identificador          | Nombre       | Descripción     | Responsable | 
+|------------------------|--------------|-----------------|-------------|
+| [HA01](HA01) | Aceptación de terminos | Como paciente, quiero leer y aceptar los términos y condiciones del servicio DermoSolutions, para conocer los riesgos, limitantes y condiciones del servicio ofrecido | - | 
+| [HA02](HA02) | Diligeniar perfil de usuario| Como paciente, quiero poder diligenciar mi perfil de usuario, para poder hacer uso de la aplicación DermoSolutions | - | 
+| [HA03](HA03) | Diligeniar perfil dermatologico | Como paciente, quiero crear mi perfil dermatológico especificando mi tipo de piel, para que el médico especialista pueda tener una idea de las posibles afectaciones de acuerdo con el tipo| - |
+| [HA04](HA04) | Crear consulta | Como paciente, luego de crear mis datos básicos quiero crear una consulta sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
