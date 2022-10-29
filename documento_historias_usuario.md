@@ -15,6 +15,7 @@
 | [HW11](HW11) | Visualizar la agenda de los próximos meses | Como médico quiero ver la agenda de los próximos meses para programar las consultas a realizar | - |
 | [HW12](HW12) | Consultar un paciente | Como médico quiero buscar un paciente a partir de unos filtros, para detallar la información del mismo, casos y/o diagnósticos | - |
 | [HW13](HW13) | Realizar seguimiento | Como médico, quiero poder realizar el seguimiento de un tratamiento revisando las imágenes enviadas por el paciente, para controlar el avance| - |
+| [HW14](HW14) | Resolver dudas seguimiento tratamiento | Como médico, quiero poder resolver las inquietudes o reacciones del tratamiento de un paciente, para tener claridad sobre dudas o pasos que este debe seguir| - |
  
 ## Listado de historias de usuario APP
 
@@ -29,4 +30,7 @@
 | [HA07](HA07) | Tratamiento automático | Como paciente, quiero recibir un diagnóstico y tratamiento automático, para poder resolver mi problema dermatológico| - |
 | [HA08](HA08) | Anexar imágenes al caso | Como paciente, quiero poder anexar imágenes del área afectada, para poder tener un diagnóstico más preciso de mi problema dermatológico| - |
 | [HA09](HA09) | Recordatorio medicamentos | Como paciente, quiero poder tener un sistema de recordatorios acerca de la toma de los medicamentos, para poder llevar el tratamiento sugerido por el médico especialista| - |
-| [HA10](HA10) | Seguimiento tratamiento | Como paciente, quiero poder tomar o anexar imágenes del avance del problema dermatológico, para que el médico especialista pueda realizar un seguimiento del tratamiento sugerido| - |
+| [HA10](HA10) | Dudas seguimiento tratamiento | Como paciente, quiero poder enviar mis inquietudes o reacciones al médico sobre mi tratamiento, para tener claridad sobre dudas o pasos a seguir en este| - |
+| [HA11](HA11) | Imágenes seguimiento tratamiento | Como paciente, quiero poder tomar o anexar imágenes del avance del problema dermatológico, para que el médico especialista pueda realizar un seguimiento del tratamiento sugerido| - |
+| [HA12](HA12) | Aprobar o rechazar un diagnostico | Como paciente, quiero poder aceptar o rechazar el diagnostico que me fue enviado, para que en caso de ser rechazado el diagnostico el problema se vuelva a poner disponible para otros médicos| - |
+
