@@ -24,7 +24,7 @@
 | [HA01](HA01) | Aceptación de terminos | Como paciente, quiero leer y aceptar los términos y condiciones del servicio DermoSolutions, para conocer los riesgos, limitantes y condiciones del servicio ofrecido | - | 
 | [HA02](HA02) | Diligenciar perfil de usuario| Como paciente, quiero poder diligenciar mi perfil de usuario, para poder hacer uso de la aplicación DermoSolutions | - | 
 | [HA03](HA03) | Diligenciar perfil dermatologico | Como paciente, quiero crear mi perfil dermatológico especificando mi tipo de piel, para que el médico especialista pueda tener una idea de las posibles afectaciones de acuerdo con el tipo| - |
-| [HA04](HA04) | Crear consulta | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
+| [HA04](HA04) | Crear caso | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
 | [HA05](HA05) | Crear solicitud de diagnostico | Como paciente, quiero crear una solicitud de diagnóstico de mi problema dermatológico, para poder obtener un tratamiento a través de DermoSolutions| - |
 | [HA06](HA06) | Configuración DermoSolutions | Como paciente, quiero poder configurar mis opciones de localización, idioma e internacionalización, para poder hacer uso de la aplicación DermoSolutions de una forma más natural y amigable| - |
 | [HA07](HA07) | Tratamiento automático | Como paciente, quiero recibir un diagnóstico y tratamiento automático, para poder resolver mi problema dermatológico| - |
