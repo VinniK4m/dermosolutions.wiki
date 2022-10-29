@@ -16,12 +16,6 @@
 | [HW12](HW12) | Consultar un paciente | Como médico quiero buscar un paciente a partir de unos filtros, para detallar la información del mismo, casos y/o diagnósticos | - |
 | [HW13](HW13) | Realizar seguimiento | Como médico, quiero poder realizar el seguimiento de un tratamiento revisando las imágenes enviadas por el paciente, para controlar el avance| - |
  
-
-
-
-Notas para tener en cuenta: 
-1. Cuando un paciente registre de manera automática asigna los posibles médicos que pueden ver los casos. 
-
 ## Listado de historias de usuario APP
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
