@@ -1,6 +1,7 @@
 ### Actas de reunión
 * [Acta semana 01](acta_semana_01)
 * [Acta semana 02](acta_semana_02)
+* [Acta semana 03](acta_semana_03)
 
 ### Semana 01
 * [Generalidades](Generalidades-de-proyecto)
