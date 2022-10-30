@@ -2,15 +2,6 @@
 
 En el siguiente documento se encuentra la descripción de los siguientes ítems:
 
-* ¿Cúal es el problema a resolver?
-* Los objetivos de los StakeHolders 
-* Riesgos Identificados
-* Restricciones de Negocio. 
+* Escenarios de calidad
 
-Finalmente se presentan los Modelos: 
-* de Contexto
-* de Dominio de problema
-* de Despliegue
-* de Componentes
-
-El documento se puede descargar [Aquí -> Documento Visión de Arquitectura.pdf](https://github.com/VinniK4m/dermosolutions/files/9848529/04.Vision.de.Arquitectura.pdf)
+El documento se puede descargar [Aquí -> Documento Escenarios_Calidad.pdf](https://github.com/VinniK4m/dermosolutions/files/9848529/04.Vision.de.Arquitectura.pdf)
