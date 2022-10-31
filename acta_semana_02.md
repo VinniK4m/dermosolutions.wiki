@@ -2,7 +2,7 @@
 
 | Fecha/hora Inicio| Fecha/hora Fin |  Documentador |
 |------------------------|--------------|------|
-|18/10/2021 10:00 pm| 18/10/2021 10:50 pm | Giovanni Briceño|
+|18/10/2022 10:00 pm| 18/10/2022 10:50 pm | Giovanni Briceño|
 
 ### Participantes
 - [X] Cesar Chembi 
@@ -33,7 +33,7 @@ Se finaliza la reunión, se programa reunión para el día sábado para revisar 
 
 ### Tareas en curso
 | Tareas| Detalle | Estado |Encargado| 
-|------------------------|--------------|--------------|--------------|
+|-----|-------------------|--------------|--------------|--------------|
 ||||
 
 ### Compromisos
