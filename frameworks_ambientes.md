@@ -51,4 +51,4 @@ Un ambiente de desarrollo es todo aquello que se necesita a la hora de desarroll
 Para el desarrollo del proyecto se han definido los siguientes ambientes
 
 * Pycharm y Visual Studio Code como IDE para el backend y el frontend
-* Kotlin 
+* Android Studio como IDE para el desarrollo de la app en Android 
