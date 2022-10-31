@@ -5,7 +5,7 @@ El siguiente listado de historias de usuario posterior a la priorización y depu
 |------------------------|--------------|-----------------|-------------|
 | [HW01](HW01) | Registrarme como médico | Como médico quiero poder registrarme en la aplicación DermoSolutions, para poder realizar diagnósticos a los pacientes | - | 
 | [HW02](HW02) | Registrar soportes de autenticidad | Como médico quiero poder cargar los documentos que certifican mi licencia para ejercer como especialista en el ramo de dermatología, para poder diagnosticar pacientes | - | 
-| [HW03](HW03) | Visualizar el listados de casos disponibles |Visualizar el listado de casos de pacientes que se hayan relacionado por especialidad y síntomas al médico, para seleccionar alguno y generar diagnóstico | - | 
+| [HW03](HW03) | Visualizar el listados de casos disponibles |Como médico quiero, visualizar el listado de casos de pacientes que se hayan relacionado por especialidad y síntomas al médico, para seleccionar alguno y generar diagnóstico | - | 
 | [HW04](HW04) | Visualizar información de un caso clínicos | Como médico quiero visualizar la información de un caso registrado por un paciente, para generar un diagnóstico * tal como su ficha personal y las fotos de las lesiones enviadas *| - | 
 | [HW05](HW05) | Reclamar o liberar un caso | Como médico quiero poder reclamar o liberar un caso que se esta analizando, para diagnosticar o permitir que un colega lo trabaje  | - | 
 | [HW06](HW06) | Registrar el diagnóstico un caso | Como médico quiero poder registrar el diagnóstico de un caso, para que el paciente pueda consultarlo| - | 
