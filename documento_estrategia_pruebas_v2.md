@@ -10,6 +10,31 @@ V1.0.0
 Dermosolutions es un conjunto de aplicaciones orientadas a la telemedicina que buscan facilitar la interacción entre usuarios que desean conocer información fiable de diagnósticos y tratamiento de incidencias dermatológicas de manera supervisada por un profesional de la salud y también por medio del diagnóstico automatizado.
 
 ## 1.4 Funcionalidades CORE:
+|Prioridad|Historia|PHU|Seleccionadas|
+|:----|:----|:----|:----|
+| | | | |
+|1|HA02 - Diligenciar perfil de usuario|5|5|
+|2|HA03 - Diligenciar perfil dermatologico|5|5|
+|3|HW01 - Registrarme como médico|5|5|
+|4|HW02 - Registrar soportes de autenticidad|3|3|
+|5|HA04 - Crear caso|5|5|
+|6|HA08 - Anexar imágenes al caso|3|3|
+|7|HA05 - Crear solicitud de diagnostico|5|5|
+|8|HW03 - Visualizar el listados de casos disponibles|3|3|
+|9|HW05 - Reclamar o liberar un caso|1|1|
+|10|HW06 - Registrar el diagnóstico un caso|5|5|
+|11|HA12 - Aprobar o rechazar un diagnostico|1|1|
+|12|HA07 - Tratamiento automático|5|5|
+|13|HW04 - Visualizar información de un caso clínicos|3|3|
+|14|HA10 - Dudas seguimiento tratamiento|3|3|
+|15|HA11 - Imágenes seguimiento tratamiento|3|3|
+|16|HW13 - Realizar seguimiento|3|3|
+|17|HW07 - Consultar la lista de casos que un médico ha diagnosticado|3|3|
+|18|HW09 - Consultar la lista de diagnósticos que un médico ha realizado|3|3|
+|19|HA06 - Configuración DermoSolutions|1|1|
+|20|HA01 - Aceptación de terminos|1|1|
+| | |66|66|
+
 
 ## 1.5 Diagrama de arquitectura:
 
