@@ -192,6 +192,7 @@ La distribución de los recursos económicos se hará de acuerdo con la prueba h
 se muestra el plan de tareas con las horas asignadas.
 
 **Firebase Test lab:**
+
 Presupuesto tomado: $ 200 USD
 
 ![image](https://user-images.githubusercontent.com/78766013/198926108-f65c5632-8f95-44b2-8084-6176601492d9.png)
@@ -201,7 +202,9 @@ ingeniero, en los cuales deberán tener instaladas todas las herramientas necesa
 del proyecto.
 
 **SonarLint (https://www.sonarlint.org/)**
-Presupuesto tomado: $ 0 USD)
+
+Presupuesto tomado: $ 0 USD
+
 Se usará la extensión de IDE SonarLint, como analizador estático de código con el fin de detectar y corregir
 error de calidad. Esta extensión no tiene ningún costo.
 
