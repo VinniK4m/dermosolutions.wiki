@@ -34,3 +34,21 @@ Test Lab usa dispositivos de producción reales que se ejecutan en un centro de 
 tu app. En estos dispositivos, se escriben API actualizadas en la memoria flash y la configuración regional es
 personalizable. Esto permite que hagas pruebas de uso de la app en el hardware y las configuraciones que
 enfrentará en el uso real.
+
+### **Frameworks**
+
+Un framework se puede definir como un entorno de trabajo que facilita la labor de programación, ofreciendo características y funciones que aceleran el proceso, reduciendo los errores, favoreciendo el trabajo colaborativo y para obtener un producto de mayor calidad.
+
+Para el desarrollo del proyecto se han definido los siguientes frameworks
+
+* Flask para el desarrollo del API
+* Pytest para las pruebas unitarias del API
+
+### **Ambientes**
+
+Un ambiente de desarrollo es todo aquello que se necesita a la hora de desarrollar una app o un software. El objetivo principal es maximizar el rendimiento del desarrollo, ofreciendo servicios integrales en un solo programa.
+
+Para el desarrollo del proyecto se han definido los siguientes ambientes
+
+* Pycharm y Visual Studio Code como IDE para el backend y el frontend
+* Kotlin 
