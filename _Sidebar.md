@@ -18,6 +18,7 @@
 
 ### Semana 03
 * [Hoja de trabajo escenarios de calidad](escenarios_calidad)
+* [BackLog y Velocidad](backLog_velocidad)
 * [Documento con historias de usuario](documento_historias_usuario)
 * [Documento Estrategia de pruebas V2.0](Documento-estrategia-de-pruebas-v2.0)
 * [Frameworks y ambientes ](frameworks_ambientes)
