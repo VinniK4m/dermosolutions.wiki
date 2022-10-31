@@ -17,15 +17,15 @@ El siguiente listado de historias de usuario posterior a la priorización y depu
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HA01](HA01) | Aceptación de terminos | Como paciente, quiero leer y aceptar los términos y condiciones del servicio DermoSolutions, para conocer los riesgos, limitantes y condiciones del servicio ofrecido | - | 
-| [HA02](HA02) | Diligenciar perfil de usuario| Como paciente, quiero poder diligenciar mi perfil de usuario, para poder hacer uso de la aplicación DermoSolutions | - | 
-| [HA03](HA03) | Diligenciar perfil dermatologico | Como paciente, quiero crear mi perfil dermatológico especificando mi tipo de piel, para que el médico especialista pueda tener una idea de las posibles afectaciones de acuerdo con el tipo| - |
-| [HA04](HA04) | Crear caso | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
-| [HA05](HA05) | Crear solicitud de diagnostico | Como paciente, quiero crear una solicitud de diagnóstico de mi problema dermatológico, para poder obtener un tratamiento a través de DermoSolutions| - |
-| [HA06](HA06) | Configuración DermoSolutions | Como paciente, quiero poder configurar mis opciones de localización, idioma e internacionalización, para poder hacer uso de la aplicación DermoSolutions de una forma más natural y amigable| - |
-| [HA07](HA07) | Tratamiento automático | Como paciente, quiero recibir un diagnóstico y tratamiento automático, para poder resolver mi problema dermatológico| - |
-| [HA08](HA08) | Anexar imágenes al caso | Como paciente, quiero poder anexar imágenes del área afectada, para poder tener un diagnóstico más preciso de mi problema dermatológico| - |
-| [HA10](HA10) | Dudas seguimiento tratamiento | Como paciente, quiero poder enviar mis inquietudes o reacciones al médico sobre mi tratamiento, para tener claridad sobre dudas o pasos a seguir en este| - |
-| [HA11](HA11) | Imágenes seguimiento tratamiento | Como paciente, quiero poder tomar o anexar imágenes del avance del problema dermatológico, para que el médico especialista pueda realizar un seguimiento del tratamiento sugerido| - |
-| [HA12](HA12) | Aprobar o rechazar un diagnostico | Como paciente, quiero poder aceptar o rechazar el diagnostico que me fue enviado, para que en caso de ser rechazado el diagnostico el problema se vuelva a poner disponible para otros médicos| - |
+| [HAP01](HA01) | Aceptación de terminos | Como paciente, quiero leer y aceptar los términos y condiciones del servicio DermoSolutions, para conocer los riesgos, limitantes y condiciones del servicio ofrecido | - | 
+| [HAP02](HA02) | Diligenciar perfil de usuario| Como paciente, quiero poder diligenciar mi perfil de usuario, para poder hacer uso de la aplicación DermoSolutions | - | 
+| [HAP03](HA03) | Diligenciar perfil dermatologico | Como paciente, quiero crear mi perfil dermatológico especificando mi tipo de piel, para que el médico especialista pueda tener una idea de las posibles afectaciones de acuerdo con el tipo| - |
+| [HAP04](HA04) | Crear caso | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
+| [HAP05](HA05) | Crear solicitud de diagnostico | Como paciente, quiero crear una solicitud de diagnóstico de mi problema dermatológico, para poder obtener un tratamiento a través de DermoSolutions| - |
+| [HAP06](HA06) | Configuración DermoSolutions | Como paciente, quiero poder configurar mis opciones de localización, idioma e internacionalización, para poder hacer uso de la aplicación DermoSolutions de una forma más natural y amigable| - |
+| [HAP07](HA07) | Tratamiento automático | Como paciente, quiero recibir un diagnóstico y tratamiento automático, para poder resolver mi problema dermatológico| - |
+| [HAP08](HA08) | Anexar imágenes al caso | Como paciente, quiero poder anexar imágenes del área afectada, para poder tener un diagnóstico más preciso de mi problema dermatológico| - |
+| [HAP10](HA10) | Dudas seguimiento tratamiento | Como paciente, quiero poder enviar mis inquietudes o reacciones al médico sobre mi tratamiento, para tener claridad sobre dudas o pasos a seguir en este| - |
+| [HAP11](HA11) | Imágenes seguimiento tratamiento | Como paciente, quiero poder tomar o anexar imágenes del avance del problema dermatológico, para que el médico especialista pueda realizar un seguimiento del tratamiento sugerido| - |
+| [HAP12](HA12) | Aprobar o rechazar un diagnostico | Como paciente, quiero poder aceptar o rechazar el diagnostico que me fue enviado, para que en caso de ser rechazado el diagnostico el problema se vuelva a poner disponible para otros médicos| - |
 
