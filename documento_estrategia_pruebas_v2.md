@@ -1,6 +1,6 @@
 # 1. Aplicación bajo pruebas
 
-## 1.1 Nombre aplicación
+## 1.1 Nombre aplicación 
 Dermosolutions
 
 ## 1.2 Version
