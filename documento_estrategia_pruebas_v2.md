@@ -12,7 +12,6 @@ Dermosolutions es un conjunto de aplicaciones orientadas a la telemedicina que b
 ## 1.4 Funcionalidades CORE:
 |Prioridad|Historia|PHU|Seleccionadas|
 |:----|:----|:----|:----|
-| | | | |
 |1|HA02 - Diligenciar perfil de usuario|5|5|
 |2|HA03 - Diligenciar perfil dermatologico|5|5|
 |3|HW01 - Registrarme como médico|5|5|
