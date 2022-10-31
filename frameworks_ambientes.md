@@ -43,6 +43,7 @@ Para el desarrollo del proyecto se han definido los siguientes frameworks
 
 * Flask para el desarrollo del API
 * Pytest para las pruebas unitarias del API
+* Angular para la aplicación web
 
 ### **Ambientes**
 
@@ -52,3 +53,4 @@ Para el desarrollo del proyecto se han definido los siguientes ambientes
 
 * Pycharm y Visual Studio Code como IDE para el backend y el frontend
 * Flutter como SDK para el desarrollo de la app en Android 
+* AWS como conjunto de herramientas y servicios de cloud computing
