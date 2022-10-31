@@ -1,4 +1,5 @@
 ## Listado de historias de usuario WEB
+El siguiente listado de historias de usuario posterior a la priorización y depuración de las historias preliminares- 
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
@@ -9,13 +10,8 @@
 | [HW05](HW05) | Reclamar o liberar un caso | Como médico quiero poder reclamar o liberar un caso que se esta analizando, para diagnosticar o permitir que un colega lo trabaje  | - | 
 | [HW06](HW06) | Registrar el diagnóstico un caso | Como médico quiero poder registrar el diagnóstico de un caso, para que el paciente pueda consultarlo| - | 
 | [HW07](HW07) | Consultar la lista de casos que un médico ha diagnosticado | Como médico quiero listar los casos que he diagnosticado, para consultar la información detallada del mismo| - | 
-| [HW08](HW08) | Consultar la lista de pacientes que un médico ha diagnosticado | Como médico quiero listar los pacientes que he diagnosticado, para consultar la información detallada del mismo| - | 
 | [HW09](HW09) | Consultar la lista de diagnósticos que un médico ha realizado | Como médico quiero listar los diagnósticos que que he realizado, para consultar la información detallada del mismo| - | 
-| [HW10](HW10) | Modificar información personal y/o profesional del médico | Como médico quiero modificar mi información personal y/o profesional, para mantenerla actualizada | - | 
-| [HW11](HW11) | Visualizar la agenda de los próximos meses | Como médico quiero ver la agenda de los próximos meses para programar las consultas a realizar | - |
-| [HW12](HW12) | Consultar un paciente | Como médico quiero buscar un paciente a partir de unos filtros, para detallar la información del mismo, casos y/o diagnósticos | - |
 | [HW13](HW13) | Realizar seguimiento | Como médico, quiero poder realizar el seguimiento de un tratamiento revisando las imágenes enviadas por el paciente, para controlar el avance| - |
-| [HW14](HW14) | Resolver dudas seguimiento tratamiento | Como médico, quiero poder resolver las inquietudes o reacciones del tratamiento de un paciente, para tener claridad sobre dudas o pasos que este debe seguir| - |
  
 ## Listado de historias de usuario APP
 
@@ -29,7 +25,6 @@
 | [HA06](HA06) | Configuración DermoSolutions | Como paciente, quiero poder configurar mis opciones de localización, idioma e internacionalización, para poder hacer uso de la aplicación DermoSolutions de una forma más natural y amigable| - |
 | [HA07](HA07) | Tratamiento automático | Como paciente, quiero recibir un diagnóstico y tratamiento automático, para poder resolver mi problema dermatológico| - |
 | [HA08](HA08) | Anexar imágenes al caso | Como paciente, quiero poder anexar imágenes del área afectada, para poder tener un diagnóstico más preciso de mi problema dermatológico| - |
-| [HA09](HA09) | Recordatorio medicamentos | Como paciente, quiero poder tener un sistema de recordatorios acerca de la toma de los medicamentos, para poder llevar el tratamiento sugerido por el médico especialista| - |
 | [HA10](HA10) | Dudas seguimiento tratamiento | Como paciente, quiero poder enviar mis inquietudes o reacciones al médico sobre mi tratamiento, para tener claridad sobre dudas o pasos a seguir en este| - |
 | [HA11](HA11) | Imágenes seguimiento tratamiento | Como paciente, quiero poder tomar o anexar imágenes del avance del problema dermatológico, para que el médico especialista pueda realizar un seguimiento del tratamiento sugerido| - |
 | [HA12](HA12) | Aprobar o rechazar un diagnostico | Como paciente, quiero poder aceptar o rechazar el diagnostico que me fue enviado, para que en caso de ser rechazado el diagnostico el problema se vuelva a poner disponible para otros médicos| - |
