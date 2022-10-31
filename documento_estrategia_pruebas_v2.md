@@ -75,42 +75,53 @@ El modelo será ilustrado de manera descriptiva debido a la etapa del proyecto e
 elaborado los mock ups a continuación
 
 **Interfaz Móvil**
+
 **Vista principal**
+
 Vista que incluye acceso rápido al perfil del paciente y el listado de casos activos.
 
 **Vista perfil**
+
 En esta vista se podrá visualizar la información personal del paciente en conjunto con la opción de editar los
 campos y realizar la iniciación de configuración del perfil dermatológico
 
 **Vista de detalle de caso**
+
 Se muestra la vista detalle de cada caso que incluye información básica del médico, seguimiento del caso,
 estado de la solicitud, información básica del tratamiento y la opción de aceptar o rechazar un diagnóstico.
 
 **Vista creación de caso**
+
 En esta vista se busca de manera usable definir la parte del cuerpo en donde se encuentra la lesión o patología,
 en esta vista se permitirá añadir los soportes médicos correspondientes al caso y se dará la opción de elegir
 entre diagnostico automático o diagnostico personalizado
 
 **Vista detalle de tratamiento**
+
 En esta vista podremos ver los detalles asociados al tratamiento el cual incluye la información de los
 medicamentos, posología, frecuencia y poder establecer recordatorios
 
 **Interfaz Web**
+
 **Vista principal**
+
 Vista principal de la aplicación el cual brinda acceso rapido al perfil del medico y al listado de casos activos
 asociados a la especialidad definida en el perfil
 
 **Vista de detalle de caso**
+
 Se muestra la vista detalle de cada caso que incluye información básica del paciente, seguimiento del caso,
 estado de la solicitud, información básica del tratamiento y la opción de aceptar o rechazar el caso. Desde esta
 vista también se brinda la opción de incluir un tratamiento relacionado, programar cita, dar seguimiento al caso
 por medio de mensajes y visualizar las evidencias fotográficas.
 
 **Vista de reportes**
+
 En esta vista podremos configurar la herramienta para la generación de reportes en el cual el medico este
 interesado
 
 **Vista de perfil**
+
 En esta vista se podrá observar la información personal del médico, al mismo tiempo se dispone la edición de
 la información de este y la inclusión de los soportes qu
 
