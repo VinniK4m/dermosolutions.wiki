@@ -23,7 +23,10 @@
 * [Documento Estrategia de pruebas V2.0](Documento-estrategia-de-pruebas-v2.0)
 * [Frameworks y ambientes ](frameworks_ambientes)
 
-
+### Semana 04
+* [Modelos de arquitectura, patrones detallados y experimentos](escenarios_calidad)
+* [Refinamiento estrategias de prueba](backLog_velocidad)
+* [Documento detalle con historias de usuario](documento_historias_usuario)
 
 -----------
 
