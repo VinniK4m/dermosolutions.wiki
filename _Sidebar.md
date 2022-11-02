@@ -24,9 +24,9 @@
 * [Frameworks y ambientes ](frameworks_ambientes)
 
 ### Semana 04
-* [Modelos de arquitectura, patrones detallados y experimentos](escenarios_calidad)
-* [Refinamiento estrategias de prueba](backLog_velocidad)
-* [Documento detalle con historias de usuario](documento_historias_usuario)
+* [Modelos de arquitectura, patrones detallados y experimentos](modelos_arquitectura)
+* [Refinamiento estrategias de prueba](documento_estrategia_pruebas_refinado)
+* [Documento detalle con historias de usuario](documento_detalle_historias_usuario)
 
 -----------
 
