@@ -2,6 +2,7 @@
 * [Acta semana 01](acta_semana_01)
 * [Acta semana 02](acta_semana_02)
 * [Acta semana 03](acta_semana_03)
+* [Acta semana 04](acta_semana_04)
 
 ### Semana 01
 * [Generalidades](Generalidades-de-proyecto)
@@ -26,7 +27,9 @@
 ### Semana 04
 * [Modelos de arquitectura, patrones detallados y experimentos](modelos_arquitectura)
 * [Refinamiento estrategias de prueba](documento_estrategia_pruebas_refinado)
-* [Documento detalle con historias de usuario](documento_detalle_historias_usuario)
 
+
+### Semana 05
+* [Documento detalle con historias de usuario](documento_detalle_historias_usuario)
 -----------
 
