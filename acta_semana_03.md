@@ -2,7 +2,7 @@
 
 | Fecha/hora Inicio| Fecha/hora Fin |  Documentador |
 |------------------------|--------------|------|
-|25/10/2022 10:00 pm| 25/10/2022 10:50 pm | Cesar Alberto Chembi Vergara|
+|01/11/2022 10:00 pm| 01/11/2022 10:50 pm | Cesar Alberto Chembi Vergara|
 
 ### Participantes
 - [X] Cesar Chembi 
