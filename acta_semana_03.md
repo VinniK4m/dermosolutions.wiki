@@ -2,7 +2,7 @@
 
 | Fecha/hora Inicio| Fecha/hora Fin |  Documentador |
 |------------------------|--------------|------|
-|25/10/2022 10:00 pm| 25/10/2022 10:50 pm | Albeiro Cuadrado Machado|
+|25/10/2022 10:00 pm| 25/10/2022 10:50 pm | Cesar Alberto Chembi Vergara|
 
 ### Participantes
 - [X] Cesar Chembi 
@@ -10,7 +10,7 @@
 - [X] Giovanni Briceño
 - [X] Albeiro Cuadrado
 
-Se reunió el grupo vía Meet para revisar los temas de la semana 2
+Se reunió el grupo vía Meet para revisar los temas de la semana 3
 
 ### Temas a tratar
 [1] Observaciones Semana 3
