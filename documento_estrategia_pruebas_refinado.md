@@ -1,3 +1,9 @@
+# 0. Versión del documento
+
+|Versión|Descripción|
+|:----|:----|
+|003|Se añaden las observaciones de estrategia de pruebas para los atributos observabilidad y usabilidad dentro de las secciones 2.4 TNT y 2.5 Distribución de esfuerzos |
+
 # 1. Aplicación bajo pruebas
 
 ## 1.1 Nombre aplicación 
@@ -273,6 +279,11 @@ Tabla 3. TNT
 
 ![image](https://user-images.githubusercontent.com/78766013/198926199-dc27f8a9-e3c6-4495-852f-924f4a47bbc9.png)
 
+
+Finalmente, Para cumplir los objetivos " Aplicar pruebas de internacionalización en la aplicación Web y movil ", se utilizará el servicio de cambio de localización que ofrece la herramienta FirebaseTestLab, el cual permite evaluar la internacionalización. 
+Al ultimo objetivos "Aplicar pruebas de usabilidad", utilizarermos [Axe](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) para validar atributos de accesibilidad, sin embargo para las pruebas de usabilidad, se utizarán pruebas de guerrilla previa al lanzamiento de la aplicacion, la idea a futuro es utilizar servicios de usabilidad remoto que midan las interacciones del usuario posterior al lanzamiento
+
+
 # 2.5 Distribución de esfuerzo
 A partir de la información en la Tabla 1. Plan de trabajo y la Tabla 2. Distribución de horas en Firebase Test lab;
 se puede aplicar el patrón de distribución de esfuerzo de pirámide de automatización, en el cual, se le da nivel
@@ -305,3 +316,5 @@ calidad del código escrito, su funcionalidad y la mantenibilidad con el uso de 
 
 3. Las pruebas de sistema estarán enfocadas en la integración ya que es una de las prioridades el
 diagnostico automático. 
+
+Los componentes que contienen interfaz como la aplicación web y la aplicación movil se harán pruebas de internacionalización validando los atributos o etiquetas usados, aplicando estrategias de localización. Finalmente la usabilidad se hará en la ultima semana de la estrategía prueba de guerrilla, para validar con usuarios de prueba la experiencia de usar la aplicación, sin embargo, se espera que de manera remota se pueda medir la usabilidad y la interacción del usuario. 
