@@ -13,5 +13,7 @@ El documento se puede descargar [Aquí -> Documento formato pdf](https://github.
 
 ### Patrones detallados
 
-
 ### Experimentos
+
+
+El documento se puede descargar [Aquí -> Documento formato pdf](https://github.com/VinniK4m/dermosolutions/files/9947243/Diseno_Experimentos.pdf)
