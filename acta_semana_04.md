@@ -19,9 +19,12 @@ Se reunió el grupo vía Meet para revisar los temas de la semana 4
 
 [2] Avance semana 4   
 Se revisan los entregables de la semana, se determina: 
-1. Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento (50 puntos)
+1. Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento 
+
    Modelos de arquitectura
+
    Diseño detallado de arquitectura
+
    Diseño del experimento de arquitectura
 
 2. Refinamiento estrategia de pruebas 
