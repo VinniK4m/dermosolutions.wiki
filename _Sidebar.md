@@ -26,7 +26,7 @@
 
 ### Semana 04
 * [Modelos de arquitectura, patrones detallados y experimentos](modelos_arquitectura)
-* [Refinamiento estrategias de prueba](documento_estrategia_pruebas_refinado)
+* [Refinamiento estrategias de prueba v3.0](documento_estrategia_pruebas_refinado)
 
 
 ### Semana 05
