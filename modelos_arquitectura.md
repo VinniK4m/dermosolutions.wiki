@@ -13,7 +13,7 @@ El documento se puede descargar [Aquí -> Documento formato pdf](https://github.
 
 ### Patrones detallados
 El documento con los patrones detallados se puede descargar en el siguiente enlace. 
-[Patrones Detallados.pdf](https://github.com/VinniK4m/dermosolutions/files/9947789/Patrones.Detallados.pdf)
+[Aquí -> Patrones Detallados.pdf](https://github.com/VinniK4m/dermosolutions/files/9947789/Patrones.Detallados.pdf)
 ### Experimentos
 
 
