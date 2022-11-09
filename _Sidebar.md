@@ -30,6 +30,10 @@
 
 
 ### Semana 05
+* [Documento de arquitectura refinado y detallado](modelos_arquitectura_refinado)
+* [Diseño final experimentos](experimentos_final)
+
+### Semana 06
 * [Documento detalle con historias de usuario](documento_detalle_historias_usuario)
 -----------
 
