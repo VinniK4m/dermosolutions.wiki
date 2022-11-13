@@ -2,7 +2,7 @@
 
 | Fecha/hora Inicio| Fecha/hora Fin |  Documentador |
 |------------------------|--------------|------|
-|01/11/2022 10:00 pm| 01/11/2022 10:50 pm | Cesar Alberto Chembi Vergara|
+|08/11/2022 10:00 pm| 08/11/2022 10:50 pm | Juan Camilo Acevedo Bedoya|
 
 ### Participantes
 - [X] Cesar Chembi 
@@ -10,7 +10,7 @@
 - [X] Giovanni Briceño
 - [X] Albeiro Cuadrado
 
-Se reunió el grupo vía Meet para revisar los temas de la semana 4
+Se reunió el grupo vía Meet para revisar los temas de la semana 5
 
 ### Temas a tratar
 [1] Observaciones Semana 4
