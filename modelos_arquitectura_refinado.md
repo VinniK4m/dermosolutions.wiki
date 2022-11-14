@@ -7,8 +7,7 @@ Los modelos de arquitectura que se trabajaron fueron:
 
 
 
-El documento se puede descargar [Aquí -> Documento formato pdf](https://github.com/VinniK4m/dermosolutions/files/9947201/Modelos.de.arquitectura.pdf)
-
+El documento se puede descargar [Aquí -> Documento formato pdf](https://github.com/VinniK4m/dermosolutions/files/9998914/Diseno_Arquitectura_Detallado.pdf)
 ### Patrones detallados
 El documento con los patrones detallados se puede descargar en el siguiente enlace. 
 [Aquí -> Patrones Detallados.pdf](https://github.com/VinniK4m/dermosolutions/files/9998672/Patrones.Detallados.pdf)
