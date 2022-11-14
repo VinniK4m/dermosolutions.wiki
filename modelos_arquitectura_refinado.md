@@ -3,7 +3,7 @@
 Los modelos de arquitectura que se trabajaron fueron: 
 * Vista Funcional: En este se refinan los componentes que tendrá la aplicación, se detallan y se eliminan aquellos que no tienen una historia de usuario asociada. 
 * Vista de despliegue: De igual manera de descomponen los artefactos indicando con mayor detalle en donde se van a ubicar. 
-* Vista de Información: En este modelo presentamos un diagrama de paquetes donde indicamos los objetos que se han de crear y la relación de los mismos. _**Inicialmente no se realiza la conexión clase a clase**_ ya que lo que queremos presentar es el flujo de información. 
+* Vista de Información: En esta vista presentamos un diagrama de estados donde se presenta el flujo de información. 
 
 
 
