@@ -35,6 +35,10 @@
 * [Diseño final experimentos](experimentos_final)
 
 ### Semana 06
+* [Informe de avance de la ejecución de los experimentos de arquitectura sobre validación atributos de calidad](ejecucion_experimentos)
+* [Avance del prototipo (Mockup) Web/Móvil](mockups)
+
+### Semana 07
 * [Documento detalle con historias de usuario](documento_detalle_historias_usuario)
 -----------
 
