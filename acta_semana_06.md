@@ -2,7 +2,7 @@
 
 | Fecha/hora Inicio| Fecha/hora Fin |  Documentador |
 |------------------------|--------------|------|
-|08/11/2022 10:00 pm| 08/11/2022 10:50 pm | Juan Camilo Acevedo Bedoya|
+|08/15/2022 10:00 pm| 08/15/2022 10:50 pm | Juan Camilo Acevedo Bedoya|
 
 ### Participantes
 - [X] Cesar Chembi 
@@ -10,29 +10,32 @@
 - [X] Giovanni Briceño
 - [X] Albeiro Cuadrado
 
-Se reunió el grupo vía Meet para revisar los temas de la semana 5
+Se reunió el grupo vía Meet para revisar los temas de la semana 6
 
 ### Temas a tratar
-[1] Observaciones Semana 4
-- Se revisan los comentarios de la entrega de semana 4 y el vídeo respuesta del tutor.
-- Los comentarios recibidos fueron: Se recomienda mejorar la notación de los modelos y dar mayor profundidad a los mismos. No se encuentra justificación de la selección de tácticas y patrones en términos de atributos de calidad
+[1] Observaciones Semana 5
+- Se revisan los comentarios de la entrega de semana 5 y el vídeo respuesta del tutor.
 - Se conversan los criterios de la reunión sincrónica- Se realiza la distribución de trabajo 
 
-[2] Avance semana 5
+[2] Avance semana 6
    
 Se revisan los entregables de la semana, se determina: 
 
-1. Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento. (Refinamiento) 
+1. Avances de experimentación 
 
-   Vista funcional. Modelos de componentes, flujo de control y conectores
+   Evidencias de la experimentación
 
-   Vista de información. Modelos de datos, flujos de control, estructuras de datos y estrategia de replicación
+   Análisis de resultados
 
-   Patrones de diseño detallados asociados a los ASRs del proyecto
+2. Avances del prototipo 
 
-2. Diseño final de los experimentos 
+   Avance de la versión web
 
-3. Documento con la versión 3 de la estrategia de pruebas
+   Avance de la versión móvil
+
+   Implementación de condiciones de usabilidad
+
+3. Documento de arquitectura ajustado
 
 4. Plan de trabajo y tablero 
    Actualización del plan de trabajo y tablero
@@ -54,12 +57,10 @@ https://dermoapp-g3.atlassian.net/jira/software/projects/DERMOAPP/boards/1
 ### Compromisos
 | Tareas| Encargado| 
 |------------------------|--------------|
-| Vista funcional | Cesar Chembi |
-| Vista despliegue | Albeiro Cuadrado |
-| Vista de información| Giovanny Briceño |
-| Patrones de diseño | Juan Acevedo |
-| Diseño experimento 1 | Giovanny Briceño y Cesar Chembi |
-| Diseño experimento 2 | Juan Acevedo y Albeiro Cuadrado |
+| Avance prototipo versión Web | Cesar Chembi |
+| Avance prototipo versión móvil | Juan Acevedo |
+| Diseño experimento 1 | Giovanny Briceño |
+| Diseño experimento 2 | Albeiro Cuadrado |
 
 ### Anexos (Documentos, audios y/o videos )
 | Tipo| Link| 
