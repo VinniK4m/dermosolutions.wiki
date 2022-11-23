@@ -45,6 +45,5 @@
 * [Resultados finales de experimentación](resultados_experimentos)
 * [Documento de arquitectura ajustado](documento_ajustado_arquitectura)
 * [Versión inicial plan de trabajo Proyecto Final 2](version_inicial_poryecto2)
-* [Documento detalle con historias de usuario](documento_detalle_historias_usuario)
 -----------
 
