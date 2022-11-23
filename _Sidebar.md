@@ -5,6 +5,7 @@
 * [Acta semana 04](acta_semana_04)
 * [Acta semana 05](acta_semana_05)
 * [Acta semana 06](acta_semana_06)
+* [Acta semana 06](acta_semana_07)
 
 ### Semana 01
 * [Generalidades](Generalidades-de-proyecto)
@@ -40,6 +41,10 @@
 * [Avance del prototipo (Mockup) Web/Móvil](mockups)
 
 ### Semana 07
+* [Versión final del prototipo](version_final_prototipo)
+* [Resultados finales de experimentación](resultados_experimentos)
+* [Documento de arquitectura ajustado](documento_ajustado_arquitectura)
+* [Versión inicial plan de trabajo Proyecto Final 2](version_inicial_poryecto2)
 * [Documento detalle con historias de usuario](documento_detalle_historias_usuario)
 -----------
 
