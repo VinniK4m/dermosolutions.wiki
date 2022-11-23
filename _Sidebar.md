@@ -5,7 +5,7 @@
 * [Acta semana 04](acta_semana_04)
 * [Acta semana 05](acta_semana_05)
 * [Acta semana 06](acta_semana_06)
-* [Acta semana 06](acta_semana_07)
+* [Acta semana 07](acta_semana_07)
 
 ### Semana 01
 * [Generalidades](Generalidades-de-proyecto)
