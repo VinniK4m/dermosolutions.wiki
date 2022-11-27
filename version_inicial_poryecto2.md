@@ -8,9 +8,9 @@
 | [HU02](HU02) | Registrar soportes de autenticidad | Como médico quiero poder cargar los documentos que certifican mi licencia para ejercer como especialista en el ramo de dermatología, para poder diagnosticar pacientes | - | 
 | [HU03](HU03) | Visualizar el listados de casos disponibles |Como médico quiero, visualizar el listado de casos de pacientes que se hayan relacionado por especialidad y síntomas al médico, para seleccionar alguno y generar diagnóstico | - | 
 | [HU04](HU04) | Visualizar información de un caso clínicos | Como médico quiero visualizar la información de un caso registrado por un paciente, para generar un diagnóstico * tal como su ficha personal y las fotos de las lesiones enviadas *| - | 
-| [HU05](HW05) | Reclamar o liberar un caso | Como médico quiero poder reclamar o liberar un caso que se esta analizando, para diagnosticar o permitir que un colega lo trabaje  | - | 
-| [HU06](HW06) | Registrar el diagnóstico un caso | Como médico quiero poder registrar el diagnóstico de un caso, para que el paciente pueda consultarlo| - | 
-| [HU07](HW07) | Consultar la lista de casos que un médico ha diagnosticado | Como médico quiero listar los casos que he diagnosticado, para consultar la información detallada del mismo| - | 
+| [HU05](HU05) | Reclamar o liberar un caso | Como médico quiero poder reclamar o liberar un caso que se esta analizando, para diagnosticar o permitir que un colega lo trabaje  | - | 
+| [HU06](HU06) | Registrar el diagnóstico un caso | Como médico quiero poder registrar el diagnóstico de un caso, para que el paciente pueda consultarlo| - | 
+| [HU07](HU07) | Consultar la lista de casos que un médico ha diagnosticado | Como médico quiero listar los casos que he diagnosticado, para consultar la información detallada del mismo| - | 
 | [HU08](HW09) | Consultar la lista de diagnósticos que un médico ha realizado | Como médico quiero listar los diagnósticos que que he realizado, para consultar la información detallada del mismo| - | 
 | [HU09](HW13) | Realizar seguimiento | Como médico, quiero poder realizar el seguimiento de un tratamiento revisando las imágenes enviadas por el paciente, para controlar el avance| - |
 | [HU10](HA01) | Aceptación de terminos | Como paciente, quiero leer y aceptar los términos y condiciones del servicio DermoSolutions, para conocer los riesgos, limitantes y condiciones del servicio ofrecido | - | 
