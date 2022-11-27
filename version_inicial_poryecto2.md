@@ -13,7 +13,7 @@
 | [HU07](HU07) | Consultar la lista de casos que un médico ha diagnosticado | Como médico quiero listar los casos que he diagnosticado, para consultar la información detallada del mismo| - | 
 | [HU08](HW09) | Consultar la lista de diagnósticos que un médico ha realizado | Como médico quiero listar los diagnósticos que que he realizado, para consultar la información detallada del mismo| - | 
 | [HU09](HW13) | Realizar seguimiento | Como médico, quiero poder realizar el seguimiento de un tratamiento revisando las imágenes enviadas por el paciente, para controlar el avance| - |
-| [HU10](HA01) | Aceptación de terminos | Como paciente, quiero leer y aceptar los términos y condiciones del servicio DermoSolutions, para conocer los riesgos, limitantes y condiciones del servicio ofrecido | - | 
+| [HU10](HU10) | Aceptación de terminos | Como paciente, quiero leer y aceptar los términos y condiciones del servicio DermoSolutions, para conocer los riesgos, limitantes y condiciones del servicio ofrecido | - | 
 | [HU11](HA02) | Diligenciar perfil de usuario| Como paciente, quiero poder diligenciar mi perfil de usuario, para poder hacer uso de la aplicación DermoSolutions | - | 
 | [HU12](HA03) | Diligenciar perfil dermatologico | Como paciente, quiero crear mi perfil dermatológico especificando mi tipo de piel, para que el médico especialista pueda tener una idea de las posibles afectaciones de acuerdo con el tipo| - |
 | [HU13](HA04) | Crear caso | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
