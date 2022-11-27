@@ -11,7 +11,7 @@
 | [HU05](HU05) | Reclamar o liberar un caso | Como médico quiero poder reclamar o liberar un caso que se esta analizando, para diagnosticar o permitir que un colega lo trabaje  | - | 
 | [HU06](HU06) | Registrar el diagnóstico un caso | Como médico quiero poder registrar el diagnóstico de un caso, para que el paciente pueda consultarlo| - | 
 | [HU07](HU07) | Consultar la lista de casos que un médico ha diagnosticado | Como médico quiero listar los casos que he diagnosticado, para consultar la información detallada del mismo| - | 
-| [HU08](HW09) | Consultar la lista de diagnósticos que un médico ha realizado | Como médico quiero listar los diagnósticos que que he realizado, para consultar la información detallada del mismo| - | 
+| [HU08](HU08) | Consultar la lista de diagnósticos que un médico ha realizado | Como médico quiero listar los diagnósticos que que he realizado, para consultar la información detallada del mismo| - | 
 | [HU09](HW13) | Realizar seguimiento | Como médico, quiero poder realizar el seguimiento de un tratamiento revisando las imágenes enviadas por el paciente, para controlar el avance| - |
 | [HU10](HU10) | Aceptación de terminos | Como paciente, quiero leer y aceptar los términos y condiciones del servicio DermoSolutions, para conocer los riesgos, limitantes y condiciones del servicio ofrecido | - | 
 | [HU11](HA02) | Diligenciar perfil de usuario| Como paciente, quiero poder diligenciar mi perfil de usuario, para poder hacer uso de la aplicación DermoSolutions | - | 
