@@ -18,10 +18,10 @@
 | [HU12](HU12) | Diligenciar perfil dermatologico | Como paciente, quiero crear mi perfil dermatológico especificando mi tipo de piel, para que el médico especialista pueda tener una idea de las posibles afectaciones de acuerdo con el tipo| - |
 | [HU13](HU13) | Crear caso | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
 | [HU14](HU14) | Crear solicitud de diagnostico | Como paciente, quiero crear una solicitud de diagnóstico de mi problema dermatológico, para poder obtener un tratamiento a través de DermoSolutions| - |
-| [HU15](HA06) | Configuración DermoSolutions | Como paciente, quiero poder configurar mis opciones de localización, idioma e internacionalización, para poder hacer uso de la aplicación DermoSolutions de una forma más natural y amigable| - |
-| [HU16](HA07) | Tratamiento automático | Como paciente, quiero recibir un diagnóstico y tratamiento automático, para poder resolver mi problema dermatológico| - |
-| [HU17](HA08) | Anexar imágenes al caso | Como paciente, quiero poder anexar imágenes del área afectada, para poder tener un diagnóstico más preciso de mi problema dermatológico| - |
-| [HU18](HA10) | Dudas seguimiento tratamiento | Como paciente, quiero poder enviar mis inquietudes o reacciones al médico sobre mi tratamiento, para tener claridad sobre dudas o pasos a seguir en este| - |
-| [HU19](HA11) | Imágenes seguimiento tratamiento | Como paciente, quiero poder tomar o anexar imágenes del avance del problema dermatológico, para que el médico especialista pueda realizar un seguimiento del tratamiento sugerido| - |
-| [HU20](HA12) | Aprobar o rechazar un diagnostico | Como paciente, quiero poder aceptar o rechazar el diagnostico que me fue enviado, para que en caso de ser rechazado el diagnostico el problema se vuelva a poner disponible para otros médicos| - |
+| [HU15](HU15) | Configuración DermoSolutions | Como paciente, quiero poder configurar mis opciones de localización, idioma e internacionalización, para poder hacer uso de la aplicación DermoSolutions de una forma más natural y amigable| - |
+| [HU16](HU16) | Tratamiento automático | Como paciente, quiero recibir un diagnóstico y tratamiento automático, para poder resolver mi problema dermatológico| - |
+| [HU17](HU17) | Anexar imágenes al caso | Como paciente, quiero poder anexar imágenes del área afectada, para poder tener un diagnóstico más preciso de mi problema dermatológico| - |
+| [HU18](HU18) | Dudas seguimiento tratamiento | Como paciente, quiero poder enviar mis inquietudes o reacciones al médico sobre mi tratamiento, para tener claridad sobre dudas o pasos a seguir en este| - |
+| [HU19](HU19) | Imágenes seguimiento tratamiento | Como paciente, quiero poder tomar o anexar imágenes del avance del problema dermatológico, para que el médico especialista pueda realizar un seguimiento del tratamiento sugerido| - |
+| [HU20](HU20) | Aprobar o rechazar un diagnostico | Como paciente, quiero poder aceptar o rechazar el diagnostico que me fue enviado, para que en caso de ser rechazado el diagnostico el problema se vuelva a poner disponible para otros médicos| - |
 
