@@ -2,7 +2,7 @@
 
 | Fecha/hora Inicio| Fecha/hora Fin |  Documentador |
 |------------------------|--------------|------|
-|08/15/2022 10:00 pm| 08/15/2022 10:50 pm | Juan Camilo Acevedo Bedoya|
+|22/11/2022 10:00 pm| 22/11/2022 10:50 pm | JCesar Alberto Chembi Vergara|
 
 ### Participantes
 - [X] Cesar Chembi 
@@ -10,40 +10,47 @@
 - [X] Giovanni Briceño
 - [X] Albeiro Cuadrado
 
-Se reunió el grupo vía Meet para revisar los temas de la semana 6
+Se reunió el grupo vía Meet para revisar los temas de la semana 7
 
 ### Temas a tratar
-[1] Observaciones Semana 5
-- Se revisan los comentarios de la entrega de semana 5 y el vídeo respuesta del tutor.
+[1] Observaciones Semana 6
+
+- Se revisan los comentarios de la entrega de semana 6 y el vídeo respuesta del tutor.
 - Se conversan los criterios de la reunión sincrónica- Se realiza la distribución de trabajo 
 
-[2] Avance semana 6
+[2] Avance semana 7
    
 Se revisan los entregables de la semana, se determina: 
 
-1. Avances de experimentación 
+1. V​ersión final del prototipo
 
-   Evidencias de la experimentación
+   V​ersión final del prototipo web
 
-   Análisis de resultados
-
-2. Avances del prototipo 
-
-   Avance de la versión web
-
-   Avance de la versión móvil
+   V​ersión final del prototipo móvil
 
    Implementación de condiciones de usabilidad
 
-3. Documento de arquitectura ajustado
 
-4. Plan de trabajo y tablero 
-   Actualización del plan de trabajo y tablero
+2. R​esultados finales de experimentación
 
-5. Video con evidencias
-   Después de discutir sobre el alcance de cada uno, se realiza la asignación para que cada integrante trabaje un documento. 
+   Evidencias de la experimentación
 
-[3] Actualización del Jira
+   Análisis y Conclusiones de los resultados
+
+
+3. M​odelos de arquitectura y diseño ajustados conforme a los resultados de experimentación
+
+4. V​ersión inicial del plan de trabajo Proyecto Final 2
+
+5. Plan de trabajo y tablero 
+
+Actualización del plan de trabajo y tablero
+
+6. Video con evidencias   
+
+Después de discutir sobre el alcance de cada uno, se realiza la asignación para que cada integrante trabaje un documento. 
+
+7. Actualización del Jira
 
 - Se revisa el tablero de JIRA con las tareas de la semana, se realizan las definiciones y asignaciones. Cada integrante se compromete a actualizar las tareas asignadas en el tablero.
 
@@ -57,10 +64,11 @@ https://dermoapp-g3.atlassian.net/jira/software/projects/DERMOAPP/boards/1
 ### Compromisos
 | Tareas| Encargado| 
 |------------------------|--------------|
-| Avance prototipo versión Web | Cesar Chembi |
-| Avance prototipo versión móvil | Juan Acevedo |
+| Versión Final prototipo Web | Cesar Chembi |
+| Versión Final prototipo móvil | Juan Acevedo |
 | Diseño experimento 1 | Giovanny Briceño |
 | Diseño experimento 2 | Albeiro Cuadrado |
+
 
 ### Anexos (Documentos, audios y/o videos )
 | Tipo| Link| 
