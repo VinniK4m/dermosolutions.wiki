@@ -5,11 +5,11 @@ Se trato de distribuir las funcionalidades a partir de su peso en puntos de hist
 
 En la imagen siguiente se muestra la distribución.
 
-![Planeacion](https://user-images.githubusercontent.com/78027763/204175011-5e624860-d143-426d-a6ad-4b78cd9b9751.png)
+![Planeacion](https://user-images.githubusercontent.com/78027763/204181944-4a2adc70-a224-43a9-8ad5-417769829aa9.png)
 
 Se anexa un enlace al documento usado para el cálculo de la velocidad del proyecto.
 
-[Cálculo de velocidad](https://github.com/VinniK4m/dermosolutions/files/10099854/MISW-DA-CalculoVelocidad.2.xlsx)
+[Cálculo de velocidad](https://github.com/VinniK4m/dermosolutions/files/10100077/MISW-DA-CalculoVelocidad.2.xlsx)
 
 ## Listado de historias de usuario
 
