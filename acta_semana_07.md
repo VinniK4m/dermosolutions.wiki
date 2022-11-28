@@ -2,7 +2,7 @@
 
 | Fecha/hora Inicio| Fecha/hora Fin |  Documentador |
 |------------------------|--------------|------|
-|22/11/2022 10:00 pm| 22/11/2022 10:50 pm | JCesar Alberto Chembi Vergara|
+|22/11/2022 10:00 pm| 22/11/2022 10:50 pm | Cesar Alberto Chembi Vergara|
 
 ### Participantes
 - [X] Cesar Chembi 
@@ -48,7 +48,7 @@ Actualización del plan de trabajo y tablero
 
 6. Video con evidencias   
 
-Después de discutir sobre el alcance de cada uno, se realiza la asignación para que cada integrante trabaje un documento. 
+[3] Después de discutir sobre el alcance de cada uno, se realiza la asignación para que cada integrante trabaje un documento. 
 
 7. Actualización del Jira
 
@@ -66,8 +66,10 @@ https://dermoapp-g3.atlassian.net/jira/software/projects/DERMOAPP/boards/1
 |------------------------|--------------|
 | Versión Final prototipo Web | Cesar Chembi |
 | Versión Final prototipo móvil | Juan Acevedo |
-| Diseño experimento 1 | Giovanny Briceño |
-| Diseño experimento 2 | Albeiro Cuadrado |
+| Resultado final experimento 01 | Giovanny Briceño |
+| Resultado final experimento 02 | Albeiro Cuadrado |
+| Versión inicial detalle de historias de usuario | Giovanny Briceño |
+| Versión inicial sprints 1, 2 y 3 | Todo el grupo |
 
 
 ### Anexos (Documentos, audios y/o videos )
