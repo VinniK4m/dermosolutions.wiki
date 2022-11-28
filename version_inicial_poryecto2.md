@@ -1,4 +1,15 @@
 ## Versión inicial del plan de trabajo Proyecto Final 2
+Para la planeación del proyecto se siguieron los lineamientos entregados al inicio. Se tienen tres Sprint, los dos primeros de dos semanas y el ultimo de tres.
+
+Se trato de distribuir las funcionalidades a partir de su peso en puntos de historias de usuario y el relacionamiento entre ellas. Se inicia con las historias asociadas a la generación de un caso, luego se continua con las que dan soporte al caso y por ultimo se presentan las funcionalidades asociadas al tratamiento y configuración de la aplicación.
+
+En la imagen siguiente se muestra la distribución.
+
+![Planeacion](https://user-images.githubusercontent.com/78027763/204175011-5e624860-d143-426d-a6ad-4b78cd9b9751.png)
+
+Se anexa un enlace al documento usado para el cálculo de la velocidad del proyecto.
+
+[Cálculo de velocidad](https://github.com/VinniK4m/dermosolutions/files/10099854/MISW-DA-CalculoVelocidad.2.xlsx)
 
 ## Listado de historias de usuario
 
