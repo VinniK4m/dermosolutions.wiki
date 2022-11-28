@@ -61,7 +61,7 @@ Vista lado derecho con 3 partes seleccionadas
 
 
 ## Analisis de los resultados
-* Con este experimento pudimos ver que podremos y haremos uso de un patrón como MVC para separar las representaciones, de la información y de los controladores
+* Con este experimento  apreciamos que podemos y haremos uso de un patrón como MVC para separar las representaciones, de la información y de los controladores
 * Al usar un estilo como capas o libreria, en donde podremos usar elementos reusables de la interfaz el cual se sirven en forma de capas hacia otro recurso
 * Evidencia del uso de la táctica "Aggregate" el cual Permite agrupar objetos de nivel inferior como son las partes del cuerpo en un
 solo grupo, de modo que las operaciones se puedan aplicar tanto al grupo como
