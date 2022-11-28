@@ -35,4 +35,5 @@ Se anexa un enlace al documento usado para el cálculo de la velocidad del proye
 | [HU18](HU18) | Dudas seguimiento tratamiento | Como paciente, quiero poder enviar mis inquietudes o reacciones al médico sobre mi tratamiento, para tener claridad sobre dudas o pasos a seguir en este| - |
 | [HU19](HU19) | Imágenes seguimiento tratamiento | Como paciente, quiero poder tomar o anexar imágenes del avance del problema dermatológico, para que el médico especialista pueda realizar un seguimiento del tratamiento sugerido| - |
 | [HU20](HU20) | Aprobar o rechazar un diagnostico | Como paciente, quiero poder aceptar o rechazar el diagnostico que me fue enviado, para que en caso de ser rechazado el diagnostico el problema se vuelva a poner disponible para otros médicos| - |
+| [HU21](HU21) | Login | Como paciente, quiero poder hacer login, para hace uso de los servicios que ofrece la aplicación| - |
 
