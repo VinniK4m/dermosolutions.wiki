@@ -5,7 +5,7 @@ Se trato de distribuir las funcionalidades a partir de su peso en puntos de hist
 
 En la imagen siguiente se muestra la distribución.
 
-![Planeacion](https://user-images.githubusercontent.com/78027763/204181944-4a2adc70-a224-43a9-8ad5-417769829aa9.png)
+![Planeacion](https://user-images.githubusercontent.com/78027763/204191490-9bbe8a08-4efc-4acb-88ba-9890a8e7547b.png)
 
 Se anexa un enlace al documento usado para el cálculo de la velocidad del proyecto.
 
