@@ -6,3 +6,6 @@
 |2| La importancia de validar lo planeado, permite visualizar el alcance funcional de la solución, evidenciando las falencias que pudiese llegar tener.  |Giovanny Briceño|
 |3| La construcción de una solución real, permite confrontar y aplicar los conceptos y conocimientos aprendidos en este proceso de 2 años; de esta manera tener una experiencia que involucre un todo, que es importante en el proceso de aprendizaje. |Giovanny Briceño|
 |4| La importancia del diseño y ejecución de los experimentos, ya que estos permiten al grupo, solucionar dudas y tomar la mejores decisiones respecto a la incertidumbre en la decisiones de arquitectura del proyecto.  |Cesar Chembi|
+|5| Asociar siempre una historia de arquitectura y con las hipotesis a experimentar  |Albeiro Cuadrado Machado|
+|6| No confundir la usabilidad como atributo de calidad a la usabilidad de la usabilidad de interfaz o grafica |Albeiro Cuadrado Machado|
+|7| Aprovechar el expertiz de los compañeros en las distintas areas de la ingeniería de software, para priorizar la ejecución de actividades |Albeiro Cuadrado Machado|
