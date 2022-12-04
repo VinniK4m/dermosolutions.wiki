@@ -1,3 +1,3 @@
-El documento de arquitectura se modificó teniendo teniendo en cuenta que el experimento 01 no funciono como se esperaba, se modifica el diagrama de componentes. Este fue el único ajuste realizado. 
+En el siguiente enlace se presenta el Documento final de arquitectura Proyecto I 
 
-[Documento ajustado](https://github.com/VinniK4m/dermosolutions/files/10099774/Diseno_Arquitectura_Detallado_Ajusta.pdf)
+[Documento final de arquitectura](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202114-Grupo09/files/10147874/Diseno_Arquitectura_Detallado_Ajusta.pdf)
