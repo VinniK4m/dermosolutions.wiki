@@ -10,5 +10,6 @@
 |6| No confundir la usabilidad como atributo de calidad a la usabilidad de la usabilidad de interfaz o grafica |Albeiro Cuadrado Machado|
 |7| Aprovechar el expertiz de los compañeros en las distintas areas de la ingeniería de software, para priorizar la ejecución de actividades |Albeiro Cuadrado Machado|
 |8| La construcción de los mockups nos permitió tener una mejor visión del producto final esperado, y en nuestro caso el poder contar con los mockups tanto web como de la app nos facilitó, corregir de manera rápida posibles errores, evitando problemas graves en el momento de la construcción en el futuro |Cesar Chembi|
-
+|9| El entendimiento del problema es fundamental para poder hacer una correcta planeación del proyecto. Identificar las entradas y salidas, permiten generar unos modelos claros que ayuden a la fase de desarrollo e implementación  |Juan Acevedo|
+|10 | Los mockups con su funcionalidad implementada permiten identificar tempranamente si es necesario eliminar o agredar nuevas historias de usuario, que luedo serán codificadas  |Juan Acevedo|
 
