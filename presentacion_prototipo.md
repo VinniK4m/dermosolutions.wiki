@@ -14,4 +14,4 @@ En el siguiente enlace se encuentran los Mockups iniciales de la aplicación Mó
 
 En el siguiente enlace se presenta la guía de usuario
 
-[Guía de usuario.pdf](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202114-Grupo09/files/10147850/Guia.de.usuario.pdf)
+[Guía de usuario](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202114-Grupo09/files/10147850/Guia.de.usuario.pdf)
