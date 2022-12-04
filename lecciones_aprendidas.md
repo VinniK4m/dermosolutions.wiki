@@ -9,6 +9,6 @@
 |5| Asociar siempre una historia de arquitectura y con las hipótesis a experimentar  |Albeiro Cuadrado Machado|
 |6| No confundir la usabilidad como atributo de calidad a la usabilidad de la usabilidad de interfaz o grafica |Albeiro Cuadrado Machado|
 |7| Aprovechar el expertiz de los compañeros en las distintas areas de la ingeniería de software, para priorizar la ejecución de actividades |Albeiro Cuadrado Machado|
-|8| la construcción de los mockups nos permitió tener una mejor visión del producto final esperado, y en nuestro caso el poder contar con los mockups tanto web como de la app nos facilitó, corregir de manera rápida posibles errores, evitando problemas graves en el momento de la construcción en el futuro |Cesar Chembi|
+|8| La construcción de los mockups nos permitió tener una mejor visión del producto final esperado, y en nuestro caso el poder contar con los mockups tanto web como de la app nos facilitó, corregir de manera rápida posibles errores, evitando problemas graves en el momento de la construcción en el futuro |Cesar Chembi|
 
 
