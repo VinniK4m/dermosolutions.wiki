@@ -51,6 +51,7 @@
 * [Documento final de arquitectura](documento_final_arquitectura)
 * [Historias de usuario detalladas del Sprint 1 del Proyecto Final II](historias_sprint_1)
 * [Prototipo Web/Móvil](presentacion_prototipo)
+* [Documentación técnica](documentacion_tecnica)
 * [Documento de lecciones aprendidas Proyecto I](lecciones_aprendidas)
 -----------
 
