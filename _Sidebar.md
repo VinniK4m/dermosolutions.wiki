@@ -6,6 +6,7 @@
 * [Acta semana 05](acta_semana_05)
 * [Acta semana 06](acta_semana_06)
 * [Acta semana 07](acta_semana_07)
+* [Acta semana 08](acta_semana_08)
 
 ### Semana 01
 * [Generalidades](Generalidades-de-proyecto)
@@ -45,5 +46,11 @@
 * [Resultados finales de experimentación](resultados_experimentos)
 * [Documento de arquitectura ajustado](documento_ajustado_arquitectura)
 * [Versión inicial plan de trabajo Proyecto Final 2](version_inicial_poryecto2)
+
+### Semana 08
+* [Documento final de arquitectura](documento_final_arquitectura)
+* [Historias de usuario detalladas del Sprint 1 del Proyecto Final II](historias_sprint_1)
+* [Prototipo Web/Móvil](presentacion_prototipo)
+* [Documento de lecciones aprendidas Proyecto I](lecciones_aprendidas)
 -----------
 
