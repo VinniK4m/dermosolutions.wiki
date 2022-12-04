@@ -11,3 +11,7 @@ En el siguiente enlace se encuentran los Mockups iniciales de la aplicación Mó
 [Aplicación Móvil - Figma](https://www.figma.com/file/amWP2cbqmyn8rXdlE7nbiT/Dermosolutions?node-id=0%3A1&t=rquQdzri3fbJjuY6-1)
 
 ## Guía de usuario
+
+En el siguiente enlace se presenta la guía de usuario
+
+[Guía de usuario.pdf](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202114-Grupo09/files/10147850/Guia.de.usuario.pdf)
