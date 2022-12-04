@@ -46,3 +46,8 @@ https://dermoapp-g3.atlassian.net/jira/software/projects/DERMOAPP/boards/1
 | Tipo| Link| 
 |------------------------|--------------|
 | N/A| N/A| 
+
+
+- Evidencia cierre del tablero
+![image](https://user-images.githubusercontent.com/78766013/205474641-a2fd7f4a-70e8-4a72-9b95-db42c0d35ecc.png)
+
