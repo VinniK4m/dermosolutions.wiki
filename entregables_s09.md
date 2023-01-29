@@ -21,7 +21,21 @@
 |[https://github.com/albcm-uniandes/dermosolution-app](https://github.com/albcm-uniandes/dermosolution-app) | Dart - Flutter |
 
 
-## Sprint Backlog y asignación por integrante (10 puntos) Jira
+## Sprint Backlog y asignación por integrante
+
+Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [Backlog Jira](https://dermoapp-g3.atlassian.net/jira/software/projects/DGP/boards/2/backlog)
+
+
+| Identificador Historias de usuario Spint1         | Nombre       | Responsable | 
+|------------------------|--------------|-------------|
+| [HU01](HU01) | Registrarme como médico  | Giovanni Briceño |  
+| [HU06](HU06) | Registrar el diagnóstico un caso |  Cesar Chembie | 
+| [HU07](HU07) | Consultar la lista de casos que un médico ha diagnosticado | cesar Chembi | 
+| [HU11](HU11) | Diligenciar perfil de usuario|  Juan Acevedo | 
+| [HU13](HU13) | Crear caso |  Albeiro Cuadrado |
+
+
+
 ## Commits / pullrequest (15 puntos) Github
 ## Flujo de trabajo y estrategia de versionamiento (10 puntos) Github
 ## Ejecución de pruebas (10 puntos) 
