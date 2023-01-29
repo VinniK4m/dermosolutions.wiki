@@ -1,6 +1,6 @@
 ### SEMANA 1
-####Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en Excel donde se definen los cálculos para la obtención de la gráfica. Las hojas son: **Velocidad** y **Valor del negocio**. Para acceder al libro 
-[Click acá](https://uniandes.sharepoint.com/:x:/s/4bidden/EVla98XE0NtGgdDjXXcWKBABYp4BQZVv_yFNhNOhDGUEgg?e=7j24Sq)
+_Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en Excel donde se definen los cálculos para la obtención de la gráfica. Las hojas son: **Velocidad** y **Valor del negocio**. Para acceder al libro _
+_[Click acá](https://uniandes.sharepoint.com/:x:/s/4bidden/EVla98XE0NtGgdDjXXcWKBABYp4BQZVv_yFNhNOhDGUEgg?e=7j24Sq)_
 
 | Burndown Chart | Velocity Chart | Value Chart |
 |------|-----|----|
