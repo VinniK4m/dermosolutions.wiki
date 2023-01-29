@@ -1,8 +1,7 @@
 #### Backend. 
 
-La integración continua se hará con base a Github Actions, el cual se puede aprecia el script en el siguiente enlace, y el funcionamiento de este en su primera ejecución. 
-
-![image](https://user-images.githubusercontent.com/78054065/215363281-86399f87-fc81-4c6b-ada8-5ecfbe00070c.png)
+La integración continua se hará con base a Github Actions, el cual se puede aprecia el script en el siguiente enlace, y el funcionamiento de este en su primera ejecución. [https://github.com/VinniK4m/dermosbkend/blob/master/.github/workflows/django.yml](https://github.com/VinniK4m/dermosbkend/blob/master/.github/workflows/django.yml)
+El resultado de su ejecución se visualiza en la siguiente imagen: ![image](https://user-images.githubusercontent.com/78054065/215363281-86399f87-fc81-4c6b-ada8-5ecfbe00070c.png)
 
 
 El despliegue continuo inicial del backend se realizo en la plataforma Render [https://dashboard.render.com](https://dashboard.render.com) 
