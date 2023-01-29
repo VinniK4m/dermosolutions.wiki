@@ -2,23 +2,11 @@
 
 ### Parametrización de integración continua / despliegue continuo
 
-#### Backend
-
-| Repositorio | Lenguaje |
-|------|-----|
-| [https://github.com/VinniK4m/dermosbkend](https://github.com/VinniK4m/dermosbkend) | Python |
-
-
-#### Web
-
-| Repositorio | Lenguaje |
-|------|-----|
-| [https://github.com/cesar-chembi/dermosolution-web](https://github.com/cesar-chembi/dermosolution-web) | Typescript |
-
-#### App
-| Repositorio | Lenguaje |
-|------|-----|
-|[https://github.com/albcm-uniandes/dermosolution-app](https://github.com/albcm-uniandes/dermosolution-app) | Dart - Flutter |
+| Tipo | Repositorio | Lenguaje |
+|------|------|-----|
+|Backend| [https://github.com/VinniK4m/dermosbkend](https://github.com/VinniK4m/dermosbkend) | Python |
+|Web | [https://github.com/cesar-chembi/dermosolution-web](https://github.com/cesar-chembi/dermosolution-web) | Typescript |
+|App |[https://github.com/albcm-uniandes/dermosolution-app](https://github.com/albcm-uniandes/dermosolution-app) | Dart - Flutter |
 
 
 ### Sprint Backlog y asignación por integrante
@@ -30,7 +18,7 @@ Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [
 |------------------------|--------------|-------------|
 | [HU01](HU01) | Registrarme como médico  | Giovanni Briceño |  
 | [HU06](HU06) | Registrar el diagnóstico un caso |  Cesar Chembi | 
-| [HU07](HU07) | Consultar la lista de casos que un médico ha diagnosticado | cesar Chembi | 
+| [HU07](HU07) | Consultar la lista de casos que un médico ha diagnosticado | Cesar Chembi | 
 | [HU11](HU11) | Diligenciar perfil de usuario|  Juan Acevedo | 
 | [HU13](HU13) | Crear caso |  Albeiro Cuadrado |
 
