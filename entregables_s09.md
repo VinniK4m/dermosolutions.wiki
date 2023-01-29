@@ -8,6 +8,13 @@
 |Web | [https://github.com/cesar-chembi/dermosolution-web](https://github.com/cesar-chembi/dermosolution-web) | Typescript |
 |App |[https://github.com/albcm-uniandes/dermosolution-app](https://github.com/albcm-uniandes/dermosolution-app) | Dart - Flutter |
 
+Backend. 
+El despliegue continuo inicial del backend se realizo en la plataforma Render [https://dashboard.render.com](https://dashboard.render.com) 
+|Aplicaciones contenidas| Imagen del deploy|
+|-|-|
+|![rerenderdespliegue](https://user-images.githubusercontent.com/78054065/215298771-950fc63b-8943-44bc-ad14-c357a6e17cee.jpg)||
+
+
 
 ### Sprint Backlog y asignación por integrante
 
