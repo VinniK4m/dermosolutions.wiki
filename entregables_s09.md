@@ -1,27 +1,27 @@
-# Configuración del ambiente de trabajo DevOps
+## Configuración del ambiente de trabajo DevOps
 
-## Parametrización de integración continua / despliegue continuo (10 puntos) 
+### Parametrización de integración continua / despliegue continuo
 
-### Backend
+#### Backend
 
 | Repositorio | Lenguaje |
 |------|-----|
 | [https://github.com/VinniK4m/dermosbkend](https://github.com/VinniK4m/dermosbkend) | Python |
 
 
-### Web
+#### Web
 
 | Repositorio | Lenguaje |
 |------|-----|
 | [https://github.com/cesar-chembi/dermosolution-web](https://github.com/cesar-chembi/dermosolution-web) | Typescript |
 
-### App
+#### App
 | Repositorio | Lenguaje |
 |------|-----|
 |[https://github.com/albcm-uniandes/dermosolution-app](https://github.com/albcm-uniandes/dermosolution-app) | Dart - Flutter |
 
 
-## Sprint Backlog y asignación por integrante
+### Sprint Backlog y asignación por integrante
 
 Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [Backlog Jira](https://dermoapp-g3.atlassian.net/jira/software/projects/DGP/boards/2/backlog)
 
@@ -34,12 +34,23 @@ Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [
 | [HU11](HU11) | Diligenciar perfil de usuario|  Juan Acevedo | 
 | [HU13](HU13) | Crear caso |  Albeiro Cuadrado |
 
-
-
-## Commits / pullrequest (15 puntos) Github
-## Flujo de trabajo y estrategia de versionamiento (10 puntos) Github
+### Commits / pullrequest
+### Flujo de trabajo y estrategia de versionamiento (10 puntos) Github
 
 El flujo de trabajo esta definido en el siguiente enlace [Flujo de trabajo](https://github.com/VinniK4m/dermosolutions/wiki/Flujo-de-trabajo) y este aplica para los tres repositorios
 
-## Ejecución de pruebas (10 puntos) 
+### Ejecución de pruebas
+
+## Evidencias de avance semanal
+
+| Burndown Chart | Velocity Chart | Value Chart |
+|------|-----|----|
+|------|-----|----|
+
+## Tablero del Proyecto
+
+Para la gestión del proyecto se continua usando jira. En el siguiente enlace se presenta este [tablero](https://dermoapp-g3.atlassian.net/jira/software/projects/DGP/boards/2)
+
+## Video con evidencias
+
 
