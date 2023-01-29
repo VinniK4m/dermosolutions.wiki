@@ -37,8 +37,6 @@ Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [
 |Web | [https://github.com/cesar-chembi/dermosolution-web](https://github.com/cesar-chembi/dermosolution-web) |[https://github.com/cesar-chembi/dermosolution-web/pulls](https://github.com/cesar-chembi/dermosolution-web/pulls)|
 |App |[https://github.com/albcm-uniandes/dermosolution-app](https://github.com/albcm-uniandes/dermosolution-app) |[https://github.com/albcm-uniandes/dermosolution-app/pulls](https://github.com/albcm-uniandes/dermosolution-app/pulls) |
 
-https://github.com/albcm-uniandes/dermosolution-app/pulls
-
 ### Flujo de trabajo y estrategia de versionamiento ESSSSSSSSSSSSS
 
 |||
@@ -46,7 +44,6 @@ https://github.com/albcm-uniandes/dermosolution-app/pulls
 ||1.0|
 ||1.1.0|
 ||1.1.1.0|
-
 
 
 El flujo de trabajo esta definido en el siguiente enlace [Flujo de trabajo](https://github.com/VinniK4m/dermosolutions/wiki/Flujo-de-trabajo) y este aplica para los tres repositorios
