@@ -1,6 +1,7 @@
 ## Configuración del ambiente de trabajo DevOps
 
 ### Parametrización de integración continua / despliegue continuo
+[Detalles de Integración continua](integracion_continua)
 
 | Tipo | Repositorio | Lenguaje |
 |------|------|-----|
