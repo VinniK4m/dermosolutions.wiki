@@ -30,6 +30,15 @@ Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [
 | [HU13](HU13) | Crear caso |  Albeiro Cuadrado |
 
 ### Commits / pullrequest
+
+| Tipo | Repositorio | Link de pull Request|
+|------|------|-----|
+|Backend| [https://github.com/VinniK4m/dermosbkend](https://github.com/VinniK4m/dermosbkend) |[https://github.com/VinniK4m/dermosbkend/pulls](https://github.com/VinniK4m/dermosbkend/pulls)|
+|Web | [https://github.com/cesar-chembi/dermosolution-web](https://github.com/cesar-chembi/dermosolution-web) |[https://github.com/cesar-chembi/dermosolution-web/pulls](https://github.com/cesar-chembi/dermosolution-web/pulls)|
+|App |[https://github.com/albcm-uniandes/dermosolution-app](https://github.com/albcm-uniandes/dermosolution-app) |[https://github.com/albcm-uniandes/dermosolution-app/pulls](https://github.com/albcm-uniandes/dermosolution-app/pulls) |
+
+https://github.com/albcm-uniandes/dermosolution-app/pulls
+
 ### Flujo de trabajo y estrategia de versionamiento ESSSSSSSSSSSSS
 
 |||
