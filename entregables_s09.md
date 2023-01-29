@@ -19,6 +19,7 @@ La integración continua se hará con base a Github Actions, el cual se puede ap
 [Script Github Action Pipeline](https://github.com/albcm-uniandes/dermosolution-app/blob/main/.github/workflows/main.yml)
 
 ![image](https://user-images.githubusercontent.com/78766013/215361138-5feb05a6-ad68-4213-bc66-eed68294ffee.png)
+
 En este podemos apreciar los pasos para cada job, en este caso, instalamos flutter, dependencias, corremos los archivos de internacionalización, construimos el apk, corremos pruebas unitarias, generamos el reporte de cobertura, subimos el reporte a nuestra plataforma de revisión de cobertura llamada CodeCov [enlace codecov](https://app.codecov.io/gh/albcm-uniandes/dermosolution-app) 
 
 ### Sprint Backlog y asignación por integrante
