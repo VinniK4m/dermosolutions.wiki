@@ -35,7 +35,7 @@ Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [
 | [HU13](HU13) | Crear caso |  Albeiro Cuadrado |
 
 ### Commits / pullrequest
-### Flujo de trabajo y estrategia de versionamiento (10 puntos) Github
+### Flujo de trabajo y estrategia de versionamiento
 
 El flujo de trabajo esta definido en el siguiente enlace [Flujo de trabajo](https://github.com/VinniK4m/dermosolutions/wiki/Flujo-de-trabajo) y este aplica para los tres repositorios
 
