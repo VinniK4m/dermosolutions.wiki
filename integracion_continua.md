@@ -1,10 +1,3 @@
-
-| Tipo | Repositorio | Lenguaje |
-|------|------|-----|
-|Backend| [https://github.com/VinniK4m/dermosbkend](https://github.com/VinniK4m/dermosbkend) | Python |
-|Web | [https://github.com/cesar-chembi/dermosolution-web](https://github.com/cesar-chembi/dermosolution-web) | Typescript |
-|App |[https://github.com/albcm-uniandes/dermosolution-app](https://github.com/albcm-uniandes/dermosolution-app) | Dart - Flutter |
-
 #### Backend. 
 El despliegue continuo inicial del backend se realizo en la plataforma Render [https://dashboard.render.com](https://dashboard.render.com) 
 |Aplicaciones contenidas| Imagen del deploy|
