@@ -46,7 +46,8 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 ![image](https://user-images.githubusercontent.com/78766013/215394359-c6dab35a-03fc-43bd-bc7e-e0879f99e73f.png)
 
 #### Backend
-![prueba-back](https://user-images.githubusercontent.com/78027763/215394889-a4e9fbca-084e-43a4-a4a3-b9d6fafe622b.png)
+![testUBackEnd](https://user-images.githubusercontent.com/78054065/215401911-2f22d200-8f2b-4d54-95a9-8738a663aacd.png)
+![testUBackEndGH](https://user-images.githubusercontent.com/78054065/215401907-0079a9b4-dc10-4a8b-a591-4bdf9d271aa8.png)
 
 #### Web
 ![prueba-web](https://user-images.githubusercontent.com/78027763/215394894-21fd2f44-184f-422a-b300-5282f4e0411e.png)
