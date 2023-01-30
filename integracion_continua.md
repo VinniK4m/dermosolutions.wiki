@@ -18,3 +18,20 @@ La integración continua se hará con base a Github Actions, el cual se puede ap
 En este podemos apreciar los pasos para cada job, en este caso, instalamos flutter, dependencias, corremos los archivos de internacionalización, construimos el apk, corremos pruebas unitarias, generamos el reporte de cobertura, subimos el reporte a nuestra plataforma de revisión de cobertura llamada CodeCov [enlace codecov](https://app.codecov.io/gh/albcm-uniandes/dermosolution-app).
 
 Actualmente no tenemos despliegue continuo para la aplicación movil, debido a las limitaciones para crear organización en el android marketplace. Por tanto el entorno de ejecución de esta es emulación y ejecución en dispositivo fisico en local.
+
+#### FrontEnd Web
+
+La integración continua se hará con base a Github Actions, el cual se puede aprecia el script en el siguiente enlace, y el funcionamiento de este.
+
+[Script Github Actions](https://github.com/cesar-chembi/dermosolution-web/blob/master/.github/workflows/angularci.yml)
+
+![ci-web](https://user-images.githubusercontent.com/78027763/215393150-736f2f39-b0b1-4cec-9b19-e471777d39d7.png)
+
+La ejecución del flujo de trabajo se hace siguiente los siguientes pasos
+
+* Instalación de node.js
+* Instalación de dependencias
+* Creación del build
+* Ejecución de pruebas
+
+Actualmente no se tiene despliegue continuo para la aplicación web, ocasionado por problemas de configuración de los servicios de AWS. Actualmente se esta trabajando para realizar las correcciones necesarias.
