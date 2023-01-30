@@ -45,6 +45,12 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 #### App movil
 ![image](https://user-images.githubusercontent.com/78766013/215394359-c6dab35a-03fc-43bd-bc7e-e0879f99e73f.png)
 
+#### Backend
+![prueba-back](https://user-images.githubusercontent.com/78027763/215394889-a4e9fbca-084e-43a4-a4a3-b9d6fafe622b.png)
+
+#### Web
+![prueba-web](https://user-images.githubusercontent.com/78027763/215394894-21fd2f44-184f-422a-b300-5282f4e0411e.png)
+
 
 ## Evidencias de avance semanal
 
