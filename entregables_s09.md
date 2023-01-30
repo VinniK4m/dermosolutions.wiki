@@ -39,6 +39,12 @@ Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [
 - El flujo de trabajo esta definido en el siguiente enlace [Flujo de trabajo](https://github.com/VinniK4m/dermosolutions/wiki/Flujo-de-trabajo) y este aplica para los tres repositorios
 
 ### Ejecución de pruebas
+Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera progresiva
+
+
+#### App movil
+![image](https://user-images.githubusercontent.com/78766013/215394359-c6dab35a-03fc-43bd-bc7e-e0879f99e73f.png)
+
 
 ## Evidencias de avance semanal
 
