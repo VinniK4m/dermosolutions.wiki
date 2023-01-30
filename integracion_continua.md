@@ -15,4 +15,6 @@ La integración continua se hará con base a Github Actions, el cual se puede ap
 
 ![image](https://user-images.githubusercontent.com/78766013/215361138-5feb05a6-ad68-4213-bc66-eed68294ffee.png)
 
-En este podemos apreciar los pasos para cada job, en este caso, instalamos flutter, dependencias, corremos los archivos de internacionalización, construimos el apk, corremos pruebas unitarias, generamos el reporte de cobertura, subimos el reporte a nuestra plataforma de revisión de cobertura llamada CodeCov [enlace codecov](https://app.codecov.io/gh/albcm-uniandes/dermosolution-app) 
+En este podemos apreciar los pasos para cada job, en este caso, instalamos flutter, dependencias, corremos los archivos de internacionalización, construimos el apk, corremos pruebas unitarias, generamos el reporte de cobertura, subimos el reporte a nuestra plataforma de revisión de cobertura llamada CodeCov [enlace codecov](https://app.codecov.io/gh/albcm-uniandes/dermosolution-app).
+
+Actualmente no tenemos despliegue continuo para la aplicación movil, debido a las limitaciones para crear organización en el android marketplace. Por tanto el entorno de ejecución de esta es emulación y ejecución en dispositivo fisico en local.
