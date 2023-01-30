@@ -39,7 +39,7 @@ Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [
 - El flujo de trabajo esta definido en el siguiente enlace [Flujo de trabajo](https://github.com/VinniK4m/dermosolutions/wiki/Flujo-de-trabajo) y este aplica para los tres repositorios
 
 ### Ejecución de pruebas
-Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera progresiva
+Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera progresiva. Adicionalmente usareos el servicio de CodeCov para la visibilidad y monitoreo de la cobertura de código, Al mismo tiempo que SonarCloud para la detección de incidencias de calidad como code smells, duplicaciones, incidencias de seguridad etc.
 
 
 #### App movil
