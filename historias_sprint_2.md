@@ -2,7 +2,7 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU02](HU02) | Registrar soportes de autenticidad | Como médico quiero poder registrarme en la aplicación DermoSolutions, para poder realizar diagnósticos a los pacientes | - |  
+| [HU02](HU02) | Registrar soportes de autenticidad | Como médico quiero poder cargar los documentos y los datos más importantes de los soportes que certifican mi licencia para ejercer como especialista en el ramo de dermatología, para poder diagnosticar pacientes | - |  
 | [HU05](HU05) | Reclamar o liberar un caso | Como médico quiero poder registrar el diagnóstico de un caso, para que el paciente pueda consultarlo| - | 
 | [HU08](HU08) | Consultar la lista de diagnósticos que un médico ha realizado | Como médico quiero listar los casos que he diagnosticado, para consultar la información detallada del mismo| - | 
 | [HU10](HU10) | Aceptación de términos| Como paciente, quiero poder diligenciar mi perfil de usuario, para poder hacer uso de la aplicación DermoSolutions | - | 
