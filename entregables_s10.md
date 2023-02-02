@@ -11,19 +11,6 @@
 
 En la siguiente página se detalla la información de Integración continua. [Click aquí](integracion_continua)
 
-### Sprint Backlog y asignación por integrante
-
-Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [Backlog Jira](https://dermoapp-g3.atlassian.net/jira/software/projects/DGP/boards/2/backlog)
-
-
-| Identificador Historias de usuario Spint1         | Nombre       | Responsable | 
-|------------------------|--------------|-------------|
-| [HU01](HU01) | Registrarme como médico  | Giovanni Briceño |  
-| [HU06](HU06) | Registrar el diagnóstico un caso |  Cesar Chembi | 
-| [HU07](HU07) | Consultar la lista de casos que un médico ha diagnosticado | Cesar Chembi | 
-| [HU11](HU11) | Diligenciar perfil de usuario|  Juan Acevedo | 
-| [HU13](HU13) | Crear caso |  Albeiro Cuadrado |
-
 ### Commits / pullrequest
 
 | Tipo | Repositorio | Link de pull Request|
@@ -60,6 +47,9 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 [Revisión de código - SonarQube](revision)
 
 
+## Historias de usuario detalladas del Sprint 2
+
+https://github.com/VinniK4m/dermosolutions/wiki/historias_sprint_2
 
 ## Tablero del Proyecto
 
