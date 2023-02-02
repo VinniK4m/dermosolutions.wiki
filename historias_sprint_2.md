@@ -2,8 +2,12 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU01](HU01) | Registrarme como médico | Como médico quiero poder registrarme en la aplicación DermoSolutions, para poder realizar diagnósticos a los pacientes | - |  
-| [HU06](HU06) | Registrar el diagnóstico un caso | Como médico quiero poder registrar el diagnóstico de un caso, para que el paciente pueda consultarlo| - | 
-| [HU07](HU07) | Consultar la lista de casos que un médico ha diagnosticado | Como médico quiero listar los casos que he diagnosticado, para consultar la información detallada del mismo| - | 
-| [HU11](HU11) | Diligenciar perfil de usuario| Como paciente, quiero poder diligenciar mi perfil de usuario, para poder hacer uso de la aplicación DermoSolutions | - | 
-| [HU13](HU13) | Crear caso | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
+| [HU02](HU02) | Registrar soportes de autenticidad | Como médico quiero poder registrarme en la aplicación DermoSolutions, para poder realizar diagnósticos a los pacientes | - |  
+| [HU05](HU05) | Reclamar o liberar un caso | Como médico quiero poder registrar el diagnóstico de un caso, para que el paciente pueda consultarlo| - | 
+| [HU08](HU08) | Consultar la lista de diagnósticos que un médico ha realizado | Como médico quiero listar los casos que he diagnosticado, para consultar la información detallada del mismo| - | 
+| [HU10](HU10) | Aceptación de términos| Como paciente, quiero poder diligenciar mi perfil de usuario, para poder hacer uso de la aplicación DermoSolutions | - | 
+| [HU12](HU12) | Diligenciar perfil dermatologico | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
+| [HU14](HU14) | Crear solicitud de diagnostico | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
+| [HU15](HU15) | Configuración DermoSolutions | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
+| [HU17](HU17) | Anexar imágenes al caso | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
+| [HU22](HU22) | Listar casos de paciente | Como paciente, quiero crear una consulta automática o a través de un médico sobre mi problema dermatológico, para poder obtener un diagnóstico a través de DermoSolutions| - |
