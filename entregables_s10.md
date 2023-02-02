@@ -49,7 +49,7 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 
 ## Historias de usuario detalladas del Sprint 2
 
-https://github.com/VinniK4m/dermosolutions/wiki/historias_sprint_2
+[Historias de usuario Sprint 2](https://github.com/VinniK4m/dermosolutions/wiki/historias_sprint_2)
 
 ## Tablero del Proyecto
 
