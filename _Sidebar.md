@@ -8,11 +8,12 @@
 * [Acta semana 07](acta_semana_07)
 * [Acta semana 08](acta_semana_08)
 
-### Semana 09
+### Semana 09 ( Semana 1 Proyecto II )
 * [Entregables](entregables_s09)
 
-### Semana 10
+### Semana 10 ( Semana 2 Proyecto II )
 * [Entregables](entregables_s10)
+* [Historias detalladas sprint 2](historias_sprint_2)
 ----
 
 ### Semana 01
