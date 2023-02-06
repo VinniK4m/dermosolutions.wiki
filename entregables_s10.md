@@ -60,4 +60,5 @@ Para la gestión del proyecto se continua usando jira. En el siguiente enlace se
 
 ## Video con evidencias
 
+El video con las evidencias se encuentra en voicethread con el nombre "Entrega semana 10" [Entrega semana 10](https://uniandes.voicethread.com/myvoice/?tok=164399633263e0a5411b0b14.31176189)
 
