@@ -46,6 +46,9 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 
 [Revisión de código y cobertura - SonarQube & Codecov](revision)
 
+[Retrospectiva Sprint1](https://github.com/VinniK4m/dermosolutions/files/10660643/Retrospectiva_spring1-proyecto_final.1.pdf)
+
+
 
 ## Historias de usuario detalladas del Sprint 2
 
