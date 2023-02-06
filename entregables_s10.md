@@ -44,7 +44,7 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 
 [Gráficas del proyecto semana a semana](graficas)
 
-[Revisión de código - SonarQube](revision)
+[Revisión de código y cobertura - SonarQube & Codecov](revision)
 
 
 ## Historias de usuario detalladas del Sprint 2
