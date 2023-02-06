@@ -15,5 +15,5 @@
 
 | BackEnd| WEB| APP|
 |------|-----|----|
-|||[link codecov](https://sonarcloud.io/project/overview?id=albcm-uniandes_dermosolution-app)|
+|||[link codecov](https://app.codecov.io/gh/albcm-uniandes/dermosolution-app)|
 |||![image](https://user-images.githubusercontent.com/78766013/216911026-860cda36-f20b-4beb-a0c9-20fac0241f72.png)|
