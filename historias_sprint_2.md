@@ -9,5 +9,5 @@
 | [HU12](HU12) | Diligenciar perfil dermatologico | Como paciente, quiero crear mi perfil dermatológico especificando mi tipo de piel, para que el médico especialista pueda tener una idea de las posibles afectaciones de acuerdo con el tipo| - |
 | [HU14](HU14) | Crear solicitud de diagnostico | Como paciente, quiero crear una solicitud de diagnóstico de mi problema dermatológico, para poder obtener un tratamiento a través de DermoSolutions| - |
 | [HU15](HU15) | Configuración DermoSolutions | Como paciente, quiero poder configurar mis opciones de localización, idioma e internacionalización, para poder hacer uso de la aplicación DermoSolutions de una forma más natural y amigable| - |
-| [HU17](HU17) | Anexar imágenes al caso | Como paciente, quiero poder ver el detalle de mi caso, para poder revisar la informacion suministrada y obtener aqui el detalle de mi diagnostico, tratamiento y seguimiento| - |
+| [HU17](HU17) | Ver detalles del caso | Como paciente, quiero poder ver el detalle de mi caso, para poder revisar la informacion suministrada y obtener aqui el detalle de mi diagnostico, tratamiento y seguimiento| - |
 | [HU22](HU22) | Listar casos de paciente | Como paciente, quiero ver el listado de las solicitudes, para hacer un seguimiento y poder ver el diagnóstico y el tratamiento de este| - |
