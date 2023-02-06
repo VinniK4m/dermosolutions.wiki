@@ -13,7 +13,8 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |Se realiza una proyección de la velocidad en los 10 días del sprint, se fue asignado el número de puntos que se fueron desarrollando porcentualmente sobre cada usuario y así llegamos a la siguiente gráfica, donde se denota el decrecimiento de los PHU en la medida que se avanza en el desarrollo del producto del Sprint.  |
 |![burndowncharSp1](https://user-images.githubusercontent.com/78054065/216906436-cda1eace-ed17-4c93-a029-33c5ebadb954.jpg) |
 |En la siguiente imagen se consolida el estado con respecto a los demás Sprints.  |
-|![burndowncharSp1](https://user-images.githubusercontent.com/78054065/216906436-cda1eace-ed17-4c93-a029-33c5ebadb954.jpg) |
+|![burndowncharSp2](https://user-images.githubusercontent.com/78054065/216918215-258fa754-6ffc-4416-9406-5c35455ce4ae.jpg) |
+
 
 
 
