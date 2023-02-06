@@ -12,6 +12,4 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |Se realiza una proyección de la velocidad en los 10 días del sprint, se fue asignado el número de puntos que se fueron desarrollando porcentualmente sobre cada usuario y así llegamos a la siguiente gráfica.  |
 
 
-![burndowncharSp2](https://user-images.githubusercontent.com/78054065/216906441-66a447d1-0ac4-4491-9de3-29d147a38e00.jpg)
-
 
