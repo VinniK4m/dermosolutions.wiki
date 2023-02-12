@@ -5,7 +5,11 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |-|------|-----|----|
 |-| [Ver en Jira](https://dermoapp-g3.atlassian.net/jira/software/projects/DGP/boards/2/reports/burndown)|[Ver hoja de cálculo](https://uniandes.sharepoint.com/:x:/s/4bidden/EVla98XE0NtGgdDjXXcWKBABYp4BQZVv_yFNhNOhDGUEgg?e=7j24Sq)|[Ver hoja de cálculo](https://uniandes.sharepoint.com/:x:/s/4bidden/EVla98XE0NtGgdDjXXcWKBABYp4BQZVv_yFNhNOhDGUEgg?e=7j24Sq)|
 |1|![burdownd](https://user-images.githubusercontent.com/78054065/215402366-119a1fa9-ec0b-440b-886b-dcfcb0617ff1.png) |![graficadevelocidad](https://user-images.githubusercontent.com/78054065/215360198-980d334a-2ef7-41fa-93f9-dea665ab4585.png)|![graficadevalor](https://user-images.githubusercontent.com/78054065/215359831-29312877-60f5-4939-a89a-0ada9bed7e95.png)|
-|2|![image](https://user-images.githubusercontent.com/78766013/216909356-ea1c2651-4f13-4cc5-ac68-d18dd01a29b5.png)|![velociti1](https://user-images.githubusercontent.com/78054065/216897616-9edcb372-5ea1-4c7e-90bb-081533fa7ef3.jpg)|![burndowncharSp2](https://user-images.githubusercontent.com/78054065/216918040-f3e2e34f-1ad2-4920-997e-9d53a895baa8.jpg)|
+|2|![image](https://user-images.githubusercontent.com/78766013/216909356-ea1c2651-4f13-4cc5-ac68-d18dd01a29b5.png)|![velociti1](https://user-images.githubusercontent.com/78054065/216897616-9edcb372-5ea1-4c7e-90bb-081533fa7ef3.jpg)|![valornegocio1](https://user-images.githubusercontent.com/78054065/218341873-563c94ee-61d3-4d39-a62a-20b5e49f6ba7.jpg)|
+|3|![image](https://user-images.githubusercontent.com/78766013/216909356-ea1c2651-4f13-4cc5-ac68-d18dd01a29b5.png)|![graficadevelocidad3](https://user-images.githubusercontent.com/78054065/218341732-6268b025-ab70-4c18-bbe0-b45967beea28.png)|![graficadevalor3](https://user-images.githubusercontent.com/78054065/218341729-ee73913d-9b7c-4ded-9581-9573585f7adb.png)|
+
+
+
 
 
 | Release Burn down Chart |
