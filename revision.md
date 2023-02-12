@@ -14,7 +14,8 @@
 ### SEMANA 3
 | BackEnd| WEB| APP|
 |------|-----|----|
-|![sonarbackend3](https://user-images.githubusercontent.com/78054065/218342152-1a6050fe-17f2-4828-856c-7e4f81c7ea01.png)|[link sonar](https://sonarcloud.io/summary/overall?id=cesar-chembi_dermosolution-web)|[link sonar](https://sonarcloud.io/project/overview?id=albcm-uniandes_dermosolution-app)||![sonarbackend1](https://user-images.githubusercontent.com/78054065/216914484-44d7b589-436a-4763-8849-077fd430fbd2.png)|![sonar_web_dermosolutions](https://user-images.githubusercontent.com/78285052/216912388-893c8e11-ef32-4f3a-bbea-a7bf398d2848.png)|![sonarapp](https://user-images.githubusercontent.com/78054065/215362969-30c7b85a-fb64-4e4a-9a81-a32fc32bbe28.png)|
+|![sonarbackend3](https://user-images.githubusercontent.com/78054065/218342152-1a6050fe-17f2-4828-856c-7e4f81c7ea01.png)|![sonarbackend3](https://user-images.githubusercontent.com/78054065/218342537-d367d3ea-1674-443d-bd5c-cc8d59e59fe6.png)|![sonarapp](https://user-images.githubusercontent.com/78054065/215362969-30c7b85a-fb64-4e4a-9a81-a32fc32bbe28.png)|
+
 
 
 
