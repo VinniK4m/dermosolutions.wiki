@@ -16,7 +16,10 @@
 |------|-----|----|
 |![sonarbackend3](https://user-images.githubusercontent.com/78054065/218342152-1a6050fe-17f2-4828-856c-7e4f81c7ea01.png)|![sonarbackend3](https://user-images.githubusercontent.com/78054065/218342537-d367d3ea-1674-443d-bd5c-cc8d59e59fe6.png)|![sonarapp](https://user-images.githubusercontent.com/78054065/215362969-30c7b85a-fb64-4e4a-9a81-a32fc32bbe28.png)|
 
-
+### SEMANA 4
+| BackEnd| WEB| APP|
+|------|-----|----|
+|![sonarbackend3](https://user-images.githubusercontent.com/78054065/218342152-1a6050fe-17f2-4828-856c-7e4f81c7ea01.png)|![sonarbackend3](https://user-images.githubusercontent.com/78054065/218342537-d367d3ea-1674-443d-bd5c-cc8d59e59fe6.png)|![sonarapp](https://user-images.githubusercontent.com/78054065/215362969-30c7b85a-fb64-4e4a-9a81-a32fc32bbe28.png)|
 
 
 
@@ -27,3 +30,10 @@
 |||[link codecov](https://app.codecov.io/gh/albcm-uniandes/dermosolution-app)|
 |||![image](https://user-images.githubusercontent.com/78766013/216911026-860cda36-f20b-4beb-a0c9-20fac0241f72.png)|
 
+
+#### Análisis de cobertura Sprint 2
+
+| BackEnd| WEB| APP|
+|------|-----|----|
+|||[link codecov](https://app.codecov.io/gh/albcm-uniandes/dermosolution-app)|
+|||![image](https://user-images.githubusercontent.com/78766013/216911026-860cda36-f20b-4beb-a0c9-20fac0241f72.png)|
