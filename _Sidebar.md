@@ -17,6 +17,10 @@
 
 ### Semana 11 ( Semana 3 Proyecto II )
 * [Entregables](entregables_s11)
+
+### Semana 12 ( Semana 4 Proyecto II )
+* [Entregables](entregables_s12)
+* [Historias detalladas sprint 3](historias_sprint_3)
 ----
 
 ### Semana 01
