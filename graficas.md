@@ -22,4 +22,4 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |![burndws2](https://user-images.githubusercontent.com/78054065/220026107-5225a969-552d-4391-8c8e-528b25198a6f.png)|
 |En la siguiente imagen se consolida el estado con respecto a los demás Sprints.  |
 |![burndowncharSp2](https://user-images.githubusercontent.com/78054065/216918215-258fa754-6ffc-4416-9406-5c35455ce4ae.jpg) |
-|![consolidados2](https://user-images.githubusercontent.com/78054065/220026105-a20fb74f-0814-48eb-8876-82e2da3beb67.png|
+|![consolidados2](https://user-images.githubusercontent.com/78054065/220026105-a20fb74f-0814-48eb-8876-82e2da3beb67.png)|
