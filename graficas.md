@@ -13,6 +13,7 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 
 
 
+
 | Release Burn down Chart |
 |-|
 |Se realiza una proyección de la velocidad en los 10 días del sprint, se fue asignado el número de puntos que se fueron desarrollando porcentualmente sobre cada usuario y así llegamos a la siguiente gráfica, donde se denota el decrecimiento de los PHU en la medida que se avanza en el desarrollo del producto del Sprint.  |
