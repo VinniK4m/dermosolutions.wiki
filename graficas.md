@@ -7,7 +7,7 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |1|![burdownd](https://user-images.githubusercontent.com/78054065/215402366-119a1fa9-ec0b-440b-886b-dcfcb0617ff1.png) |![graficadevelocidad](https://user-images.githubusercontent.com/78054065/215360198-980d334a-2ef7-41fa-93f9-dea665ab4585.png)|![graficadevalor](https://user-images.githubusercontent.com/78054065/215359831-29312877-60f5-4939-a89a-0ada9bed7e95.png)|
 |2|![image](https://user-images.githubusercontent.com/78766013/216909356-ea1c2651-4f13-4cc5-ac68-d18dd01a29b5.png)|![velociti1](https://user-images.githubusercontent.com/78054065/216897616-9edcb372-5ea1-4c7e-90bb-081533fa7ef3.jpg)|![valornegocio1](https://user-images.githubusercontent.com/78054065/218341873-563c94ee-61d3-4d39-a62a-20b5e49f6ba7.jpg)|
 |3|![image](https://user-images.githubusercontent.com/78766013/216909356-ea1c2651-4f13-4cc5-ac68-d18dd01a29b5.png)|![graficadevelocidad3](https://user-images.githubusercontent.com/78054065/218341732-6268b025-ab70-4c18-bbe0-b45967beea28.png)|![graficadevalor3](https://user-images.githubusercontent.com/78054065/218341729-ee73913d-9b7c-4ded-9581-9573585f7adb.png)|
-|4|![image](https://user-images.githubusercontent.com/78766013/216909356-ea1c2651-4f13-4cc5-ac68-d18dd01a29b5.png)|![graficadevelocidad3](https://user-images.githubusercontent.com/78054065/218341732-6268b025-ab70-4c18-bbe0-b45967beea28.png)|![graficadevalor3](https://user-images.githubusercontent.com/78054065/218341729-ee73913d-9b7c-4ded-9581-9573585f7adb.png)|
+|4|![burdownd1](https://user-images.githubusercontent.com/78054065/220024268-f5ea4a3a-c503-4805-957d-2f8b84073156.png)|![velociti2](https://user-images.githubusercontent.com/78054065/220024262-892cc976-9eca-4eba-b96c-c3e38b458aa9.jpg)|![valornegocio2](https://user-images.githubusercontent.com/78054065/220024260-be1c0def-7fac-4589-9ae4-404b7580dbf3.jpg)|
 
 
 
@@ -19,7 +19,3 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |![burndowncharSp1](https://user-images.githubusercontent.com/78054065/216906436-cda1eace-ed17-4c93-a029-33c5ebadb954.jpg) |
 |En la siguiente imagen se consolida el estado con respecto a los demás Sprints.  |
 |![burndowncharSp2](https://user-images.githubusercontent.com/78054065/216918215-258fa754-6ffc-4416-9406-5c35455ce4ae.jpg) |
-
-
-
-
