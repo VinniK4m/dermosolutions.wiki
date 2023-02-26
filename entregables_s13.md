@@ -15,19 +15,18 @@ En la siguiente página se detalla la información de Integración continua. [Cl
 
 Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [Backlog Jira](https://dermoapp-g3.atlassian.net/jira/software/projects/DGP/boards/2/backlog)
 
-
+## Listado de historias de usuario
 
 | Identificador          | Nombre       |  Responsable | 
-|------------------------|--------------|--------------|
-| [HU02](HU02) | Registrar soportes de autenticidad | Giovanny Briceño |  
-| [HU05](HU05) | Reclamar o liberar un caso |  Cesar Chembi | 
-| [HU08](HU08) | Consultar la lista de diagnósticos que un médico ha realizado |  Cesar Chembi | 
-| [HU10](HU10) | Aceptación de términos|  Albeiro Cuadrado | 
-| [HU12](HU12) | Diligenciar perfil dermatologico |  Juan Acevedo |
-| [HU14](HU14) | Crear solicitud de diagnostico |  Albeiro Cuadrado |
-| [HU15](HU15) | Configuración DermoSolutions |  Juan Acevedo |
-| [HU17](HU17) | Ver detalles del caso |  Juan Acevedo |
-| [HU22](HU22) | Listar casos de paciente |  Albeiro Cuadrado |
+|------------------------|--------------|-------------|
+| [HU03](HU03) | Visualizar el listados de casos disponibles | - | 
+| [HU04](HU04) | Visualizar información de un caso clínico | - | 
+| [HU09](HU09) | Realizar seguimiento |  - |
+| [HU16](HU16) | Tratamiento automático |  - |
+| [HU18](HU18) | Dudas seguimiento tratamiento | - |
+| [HU19](HU19) | Imágenes seguimiento tratamiento |  - |
+| [HU20](HU20) | Aprobar o rechazar un diagnostico | - |
+| [HU21](HU21) | Login |  - |
 
 
 
