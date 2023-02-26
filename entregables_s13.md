@@ -19,14 +19,14 @@ Como herramienta de seguimiento del backlog se usa Jira en el siguiente enlace [
 
 | Identificador          | Nombre       |  Responsable | 
 |------------------------|--------------|-------------|
-| [HU03](HU03) | Visualizar el listados de casos disponibles | - | 
-| [HU04](HU04) | Visualizar información de un caso clínico | - | 
-| [HU09](HU09) | Realizar seguimiento |  - |
-| [HU16](HU16) | Tratamiento automático |  - |
-| [HU18](HU18) | Dudas seguimiento tratamiento | - |
-| [HU19](HU19) | Imágenes seguimiento tratamiento |  - |
-| [HU20](HU20) | Aprobar o rechazar un diagnostico | - |
-| [HU21](HU21) | Login |  - |
+| [HU03](HU03) | Visualizar el listados de casos disponibles | Cesar Chembi | 
+| [HU04](HU04) | Visualizar información de un caso clínico | Cesar Chembi | 
+| [HU09](HU09) | Realizar seguimiento |  Giovanni Briceño |
+| [HU16](HU16) | Tratamiento automático |  Giovanni Briceño |
+| [HU18](HU18) | Dudas seguimiento tratamiento | Juan Acevedo |
+| [HU19](HU19) | Imágenes seguimiento tratamiento |  Albeiro Cuadrado |
+| [HU20](HU20) | Aprobar o rechazar un diagnostico | Juan Acevedo |
+| [HU21](HU21) | Login |  Albeiro Cuadrado |
 
 
 
