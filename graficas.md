@@ -1,4 +1,4 @@
-### SEMANA 1 - 4
+### SEMANA 1 - 5
 _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en Excel donde se definen los cálculos para la obtención de la gráfica. Las hojas son: **Velocidad** y **Valor del negocio**. 
 
 |SEM| Burn down Chart  | Velocity Chart  | Value Chart    |
@@ -8,6 +8,7 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |2|![image](https://user-images.githubusercontent.com/78766013/216909356-ea1c2651-4f13-4cc5-ac68-d18dd01a29b5.png)|![velociti1](https://user-images.githubusercontent.com/78054065/216897616-9edcb372-5ea1-4c7e-90bb-081533fa7ef3.jpg)|![valornegocio1](https://user-images.githubusercontent.com/78054065/218341873-563c94ee-61d3-4d39-a62a-20b5e49f6ba7.jpg)|
 |3|![image](https://user-images.githubusercontent.com/78766013/216909356-ea1c2651-4f13-4cc5-ac68-d18dd01a29b5.png)|![graficadevelocidad3](https://user-images.githubusercontent.com/78054065/218341732-6268b025-ab70-4c18-bbe0-b45967beea28.png)|![graficadevalor3](https://user-images.githubusercontent.com/78054065/218341729-ee73913d-9b7c-4ded-9581-9573585f7adb.png)|
 |4|![burdownd1](https://user-images.githubusercontent.com/78054065/220024268-f5ea4a3a-c503-4805-957d-2f8b84073156.png)|![velociti2](https://user-images.githubusercontent.com/78054065/220024262-892cc976-9eca-4eba-b96c-c3e38b458aa9.jpg)|![valornegocio2](https://user-images.githubusercontent.com/78054065/220024260-be1c0def-7fac-4589-9ae4-404b7580dbf3.jpg)|
+|5|![puntos_historia](https://user-images.githubusercontent.com/78027763/221471677-a2f10a7f-556d-42eb-945c-5f2f8d05e22a.png)|![velocidad](https://user-images.githubusercontent.com/78027763/221470759-84eac241-041d-45a0-8f04-f3e896388139.png)|![valor-negocio](https://user-images.githubusercontent.com/78027763/221470929-bac82bc5-6e09-479a-8366-bdfbc9167a8c.png)|
 
 
 ![burndws2](https://user-images.githubusercontent.com/78054065/220026107-5225a969-552d-4391-8c8e-528b25198a6f.png)
