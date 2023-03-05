@@ -59,7 +59,7 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 ![prueba-web](https://user-images.githubusercontent.com/78027763/215394894-21fd2f44-184f-422a-b300-5282f4e0411e.png)
 
 
-## Evidencias de avance semana 5
+## Evidencias de avance semana 6
 
 [Gráficas del proyecto semana a semana](graficas)
 
