@@ -24,6 +24,9 @@
 
 ### Semana 13 ( Semana 5 Proyecto II )
 * [Entregables](entregables_s13)
+
+### Semana 14 ( Semana 6 Proyecto II )
+* [Entregables](entregables_s14)
 ----
 
 ### Semana 01
