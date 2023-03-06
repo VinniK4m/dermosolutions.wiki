@@ -9,13 +9,10 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |3|![image](https://user-images.githubusercontent.com/78766013/216909356-ea1c2651-4f13-4cc5-ac68-d18dd01a29b5.png)|![graficadevelocidad3](https://user-images.githubusercontent.com/78054065/218341732-6268b025-ab70-4c18-bbe0-b45967beea28.png)|![graficadevalor3](https://user-images.githubusercontent.com/78054065/218341729-ee73913d-9b7c-4ded-9581-9573585f7adb.png)|
 |4|![burdownd1](https://user-images.githubusercontent.com/78054065/220024268-f5ea4a3a-c503-4805-957d-2f8b84073156.png)|![velociti2](https://user-images.githubusercontent.com/78054065/220024262-892cc976-9eca-4eba-b96c-c3e38b458aa9.jpg)|![valornegocio2](https://user-images.githubusercontent.com/78054065/220024260-be1c0def-7fac-4589-9ae4-404b7580dbf3.jpg)|
 |5|![puntos_historia](https://user-images.githubusercontent.com/78027763/221471677-a2f10a7f-556d-42eb-945c-5f2f8d05e22a.png)|![velocidad](https://user-images.githubusercontent.com/78027763/221470759-84eac241-041d-45a0-8f04-f3e896388139.png)|![valor-negocio](https://user-images.githubusercontent.com/78027763/221470929-bac82bc5-6e09-479a-8366-bdfbc9167a8c.png)|
-|6|![puntos_historia](https://user-images.githubusercontent.com/78027763/221471677-a2f10a7f-556d-42eb-945c-5f2f8d05e22a.png)|![graficadevelocidad4](https://user-images.githubusercontent.com/78054065/223010876-ac34de42-d476-4d2f-8894-4cdb647ee825.png)|![graficadevalor4](https://user-images.githubusercontent.com/78054065/223010878-dfb7fa08-2b5e-4b25-9eb0-8bfd30d7d7ac.png)|
+|6|![burdownd2](https://user-images.githubusercontent.com/78054065/223011352-1783f751-9c95-4e5c-97f6-a9e91aae7001.png)|![graficadevelocidad4](https://user-images.githubusercontent.com/78054065/223010876-ac34de42-d476-4d2f-8894-4cdb647ee825.png)|![graficadevalor4](https://user-images.githubusercontent.com/78054065/223010878-dfb7fa08-2b5e-4b25-9eb0-8bfd30d7d7ac.png)|
 
 
 ![burndws2](https://user-images.githubusercontent.com/78054065/220026107-5225a969-552d-4391-8c8e-528b25198a6f.png)
-
-
-
 
 | Release Burn down Chart |
 |-|
@@ -25,3 +22,7 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |En la siguiente imagen se consolida el estado con respecto a los demás Sprints.  |
 |![burndowncharSp2](https://user-images.githubusercontent.com/78054065/216918215-258fa754-6ffc-4416-9406-5c35455ce4ae.jpg) |
 |![burndws2](https://user-images.githubusercontent.com/78054065/220026107-5225a969-552d-4391-8c8e-528b25198a6f.png)|
+
+
+
+
