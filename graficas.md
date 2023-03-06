@@ -1,4 +1,4 @@
-### SEMANA 1 - 5
+### SEMANA 1 - 6
 _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en Excel donde se definen los cálculos para la obtención de la gráfica. Las hojas son: **Velocidad** y **Valor del negocio**. 
 
 |SEM| Burn down Chart  | Velocity Chart  | Value Chart    |
