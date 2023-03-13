@@ -70,6 +70,7 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 ## DOCUMENTACIÓN DEL PRODUCTO FINAL
 
 [Documentación técnica del producto](graficas)
+
 [Instructivo de usuario para el uso del producto](graficas)
 
 ## TABLERO DEL PROYECTO
