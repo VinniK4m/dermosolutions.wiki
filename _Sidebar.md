@@ -27,6 +27,9 @@
 
 ### Semana 14 ( Semana 6 Proyecto II )
 * [Entregables](entregables_s14)
+
+### Semana 15 ( Semana 7 Proyecto II )
+* [Entregables](entregables_s15)
 ----
 
 ### Semana 01
