@@ -32,4 +32,5 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 
 
 
+![consolidados4](https://user-images.githubusercontent.com/78054065/224611397-7ca55636-cc32-41fc-ae06-d548ff8775b0.png)
 
