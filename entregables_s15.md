@@ -71,7 +71,6 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 
 [Documentación técnica](https://github.com/jacevedob/dermobuild/files/10955449/Documentacion.tecnica.pdf)
 
-[Instructivo de usuario para el uso del producto](graficas)
 
 ## TABLERO DEL PROYECTO
 
