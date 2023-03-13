@@ -30,6 +30,8 @@
 
 ### Semana 15 ( Semana 7 Proyecto II )
 * [Entregables](entregables_s15)
+* [Documentación producto final](documentos)
+* [Video entrega](video)
 ----
 
 ### Semana 01
