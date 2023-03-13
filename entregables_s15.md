@@ -65,11 +65,11 @@ Se avanza con la estrategia de pruebas unitarias para cada proyecto de manera pr
 
 [Revisión de código - SonarQube](revision)
 
-[Retrospecticva](revision)
+[Retrospectiva spring3 proyecto final](https://github.com/jacevedob/dermobuild/files/10955431/Retrospectiva_spring3-proyecto_final.pdf)
 
 ## DOCUMENTACIÓN DEL PRODUCTO FINAL
 
-[Documentación técnica del producto](graficas)
+[Documentación técnica](https://github.com/jacevedob/dermobuild/files/10955449/Documentacion.tecnica.pdf)
 
 [Instructivo de usuario para el uso del producto](graficas)
 
@@ -79,3 +79,4 @@ Para la gestión del proyecto se continua usando jira. En el siguiente enlace se
 
 ## VIDEO CON EVIDENCIAS
 
+[Video cierre sprint 3](https://uniandes.voicethread.com/share/22412127/)
