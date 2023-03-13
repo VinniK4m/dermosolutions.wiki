@@ -24,13 +24,9 @@ _Las gráficas de Velocidad y valor se desarrollaron en una hoja de cálculo en 
 |Se realiza una proyección de la velocidad en los 10 días del sprint, se fue asignado el número de puntos que se fueron desarrollando porcentualmente sobre cada usuario y así llegamos a la siguiente gráfica, donde se denota el decrecimiento de los PHU en la medida que se avanza en el desarrollo del producto del Sprint.  |
 |![burndowncharSp1](https://user-images.githubusercontent.com/78054065/216906436-cda1eace-ed17-4c93-a029-33c5ebadb954.jpg) |
 |![consolidados2](https://user-images.githubusercontent.com/78054065/220026105-a20fb74f-0814-48eb-8876-82e2da3beb67.png)|
+|![consolidados3](https://user-images.githubusercontent.com/78054065/224610416-3377e73a-d5ef-4bb5-bbb8-27a7cf075bb6.png)|
 |En la siguiente imagen se consolida el estado con respecto a los demás Sprints.  |
 |![burndowncharSp2](https://user-images.githubusercontent.com/78054065/216918215-258fa754-6ffc-4416-9406-5c35455ce4ae.jpg) |
 |![burndws2](https://user-images.githubusercontent.com/78054065/220026107-5225a969-552d-4391-8c8e-528b25198a6f.png)|
-
-![consolidados3](https://user-images.githubusercontent.com/78054065/224610416-3377e73a-d5ef-4bb5-bbb8-27a7cf075bb6.png)
-
-
-
-![consolidados4](https://user-images.githubusercontent.com/78054065/224611397-7ca55636-cc32-41fc-ae06-d548ff8775b0.png)
+|![consolidados4](https://user-images.githubusercontent.com/78054065/224611719-53db75ed-d021-48b2-8246-316c9c68e7cd.png)|
 
